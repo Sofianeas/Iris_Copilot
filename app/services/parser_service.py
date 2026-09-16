@@ -13,13 +13,34 @@ from app.models.validation import Validation
 
 load_dotenv()
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-client = genai.Client(api_key=GEMINI_API_KEY)
-
 MODEL_NAME = "gemini-2.5-flash"
 
 BASE_PROMPT_PATH = "prompts/base_prompt.txt"
 CLIENT_RULES_DIR = "prompts/client_rules"
+
+_client: genai.Client | None = None  # instancié paresseusement, jamais au chargement du module
+
+
+def _get_client() -> genai.Client:
+    """
+    Instancie le client Gemini au PREMIER appel seulement -- corrige un
+    défaut réel : l'ancien code plantait dès l'import de parser_service
+    (et donc de router_service, et de toute page/test qui en dépend) si
+    GEMINI_API_KEY était absente, même pour du code n'appelant jamais
+    Gemini. Comportement inchangé une fois la clé présente.
+    """
+    global _client
+    if _client is None:
+        api_key = os.getenv("GEMINI_API_KEY")
+        if not api_key:
+            raise ValueError(
+                "GEMINI_API_KEY manquante ou vide. Vérifie qu'un fichier .env "
+                "existe à la racine du projet avec la ligne "
+                "GEMINI_API_KEY=<ta_clé> -- voir aussi "
+                "https://ai.google.dev/gemini-api/docs/api-key."
+            )
+        _client = genai.Client(api_key=api_key)
+    return _client
 
 
 def load_base_prompt() -> str:
@@ -66,7 +87,7 @@ def analyser_mail(texte_mail: str, nom_client: str = "") -> str:
     prompt = construire_prompt_complet(nom_client)
     full_prompt = f"{prompt}\n\nMail à analyser :\n{texte_mail}"
 
-    response = client.models.generate_content(
+    response = _get_client().models.generate_content(
         model=MODEL_NAME,
         contents=full_prompt,
         config=types.GenerateContentConfig(
