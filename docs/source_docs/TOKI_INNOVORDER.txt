@@ -1,0 +1,38 @@
+Installation
+
+Etape 1: demande installation
+
+réception de la demande par mail sur boite SAV
+
+Dans le mail, plusieurs liens sont présents.
+
+La demande d'inter est présente dans le lien doc.google.com......
+
+
+Copier / coller le tableau dans le descriptif de footprints et mettre le lien Jotform dans le descriptif (lien permettant au techncien de remplir le PV d'intervention)
+Les deux autres liens : Drive et lien backoffice, sont à ajouter à la fin du tableau.
+
+
+Sans pièces
+1 technicien
+Temps du technicien : mentionné dans le second onglet du tableau google sheet du client « facturation »
+Date imposée : noté dans le tableau
+Heure imposée : noté dans le tableau
+Token : dans le drive IRIS-installation
+
+
+Maintenance
+
+
+Etape 1: demande de maintenance
+
+Les demandes sont envoyées par mail; les demandes seront à planifier à J+2 / GTR 2J (5/7)
+
+ 
+
+Avec ou Sans pièces (la pièce à envoyer est notée clairement dans la demande du client)
+1 technicien
+Temps du technicien : mentionné dans le mail
+Date demandée : J+2
+Heure imposée : noté dans le mail
+Token : Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.

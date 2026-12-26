@@ -1,0 +1,102 @@
+ETAM
+
+Remarque : mettre INVEST21 au cas où Différente enseigne que Etam
+
+A ne pas confondre avec ERAM
+
+On utilise TOKI, tout est très bien indiqué dedans.
+
+*Client : ETAM 
+*Code site : Présent en général dans l’objet du matériel (4 chiffres)
+
+On sélectionne le site puis le contact qui est affiché puis Valider
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*Contrat 
+Sélectionner soit **Maintenance TPE ETAM** ou soit **IMAC** ou soit **Maintenance Mobilité** ou soit **Maintenance Slovaquie ****&**** RT** (RT = République Tchèque)
+
+MAINTENANCE TPE ETAM
+
+*TYPOLOGIE
+     -Type : **P400+** ou **V400M (LIVY)**Le modèle est indiqué dans le fichier Excel de la pièce jointe du mail au niveau **Matériel (Modèle)**
+     -Sous-type : On sélectionne en fonction de ce qui écrit dans le fichier Excel de la pièce jointe du mail au niveau **Typologie panne** ou **Description panne**
+**     **-Numéro de série : Le numéro de série est indiqué dans le fichier Excel de la pièce jointe du mail au niveau **Numéro de série**
+
+*DETAILS
+     -Intitulé : Mettre **Maintenance TPE** – Nom du magasin avec code site + Ville
+Ex : Maintenance TPE UNDIZ 2574 MARSEILLE
+Ex : Maintenance TPE ETAM LIN 4589 PARIS
+     -Numéro d’incident client : Information présente dans la pièce jointe tout en bas (En général) au niveau de **N° Dossier Akkodis**
+     -Problématique : Information présente dans la pièce jointe au niveau de **Description panne** 
+     -Origine : Email
+
+Bien lire Consigne CDS
+
+*MATERIEL
+     -Besoin de matériel : Laisser sur **Oui** 
+
+*PIECE(S)
+Faire la recherche de la pièce et mettre la quantité si nécessaire
+
+*LIVRAISON
+     -Envoi de la pièce par : Mettre IRIS si on envoie la pièce 
+     -Destination : En général PUDO (Et ensuite ne rien mettre)
+
+*Travail attendu par le(s) tech. : Laisser ce qui est déjà écrit et ajouter le commentaire de la pièce jointe au niveau de **Commentaires**
+
+IMAC
+
+*TYPOLOGIE
+     -Type : **Ajout matériel **ou **Fermeture définitive **ou** ****Fermeture provisoire **ou** ****Ouverture **ou** ****Ramassage matériel **ou** ****Transfert boutique…****400M (LIVY)**Le modèle est indiqué dans le fichier Excel de la pièce jointe du mail au niveau **Matériel (Modèle)**
+     -Sous-type : Seul le type Fermeture provisoire a un sous-type donc le mettre
+**     **
+
+*DETAILS
+     -Type de ticket : Mettre Demande
+     -Intitulé : Mettre le nom du type – Nom du magasin avec code site + Ville
+Ex : Fermeture définitive UNDIZ 2574 MARSEILLE
+Ex : Ouverture ETAM LIN 4589 PARIS
+     -Problématique : Information présente dans le mail 
+     -Origine : Email
+
+Bien lire Consigne CDS
+
+*MATERIEL
+     -Besoin de matériel : Laisser sur **Oui** 
+
+*PIECE(S)
+De temps les pièces sont mises mais checker pour être sûr et notamment la quantité Faire la recherche de la pièce et mettre la quantité si nécessaire
+
+*LIVRAISON
+     -Envoi de la pièce par : Mettre IRIS si on envoie la pièce 
+     -Destination : En général PUDO (Et ensuite ne rien mettre)
+
+*Retour de pièces
+Remplir les informations en fonction de ce qui est noté dans le mail ou dans la pièce jointe
+
+*Travail attendu par le(s) tech. : Laisser ce qui est déjà écrit et ajouter le commentaire de la pièce jointe au niveau de **Commentaires**** **ou dans le mail
+
+Remplir le reste des champs en fonction des informations
+
+MAINTENANCE MOBILITE
+
+*Type : Envoi simple (On envoie juste du matériel sur le site) ou Intervention site (Un technicien intervient sur le site ou Log-ramassage (Signifie que l’on envoie un transporteur au magasin pour récupérer du matériel) ou Swap Transporteur (Le transporteur arrive avec le nouveau matériel puis récupère immédiatement l’ancien)
+
+*Sous type : 
+     -Envoi simple (Envoi client) : Batterie douchette Zebra RFID ou Imprimante A4 ou iPad ou Smartphone
+     -Intervention site (Si envoi de pièce, envoi au PUDO) : Environnement RFID ou Environnement SCO
+     -Log-ramassage (On récupère du matériel sur site) : Imprimante A4
+     -Swapt Transporteur : Douchette Zebra RFID ou Imprimante Zebra ou Imprimante Päthfinder ou iPad ou Smartphone
+
+Swap Transporteur pas d’intervention sur Site
+
+Compléter le reste du ticket en fonction des informations et en prenant en compte les différents commentaires déjà notés dans le ticket PIVOT
+
+MAINTENANCE SLOVAQUI & RT
+
+*Type
+Seul choix possible est Autre
+
+Compléter le reste du ticket en fonction des informations et en prenant en compte les différents commentaires déjà notés dans le ticket PIVOT

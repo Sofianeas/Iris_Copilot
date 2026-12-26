@@ -1,0 +1,89 @@
+INNOVORDER
+
+*Client : INNOVORDER
+
+On fait attention de supprimer tous les champs au niveau de **Site d’intervention** et de **Contact** 
+
+*SITE D’INTERVENTION 
+     -Enseigne : Présent dans le mail au niveau de **Intitulé de la demande **(On prend uniquement l’enseigne)
+Ex : Si dans l’intitulé c’est noté « Bagel corner Biganos - Demande intervention urgente – Problèmes micro-coupures » alors l’enseigne est BAGEL CORNER BIGANOS
+     -Adresse : Présent dans le mail au niveau de **Adresse d’intervention** 
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le mail au niveau de **Adresse d’intervention**
+     -Ville : Présent dans le mail au niveau de **Adresse d’intervention**
+     -Pays : Présent dans le mail au niveau de **Adresse d’intervention**
+**     **-Code Site : S’il y en a un dans le mail, on le met sinon on ne met rien
+
+*CONTACT
+      -Prénom / Nom / Portable / Fixe / Email / Pays : Présent dans le mail au niveau de **Contact** &** Téléphone** 
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*Contrat 
+3 Types de Contrat : 
+     -Maintenance France
+     -IMAC France
+     -IMAC DOM-TOM
+     -Logistique France
+
+MAINTENANCE FRANCE (= Uniquement problème en France)
+
+*Type : Il n’y a que **Autre**
+
+*DETAILS
+     -Type de ticket : **Incident **
+     -Intitulé : Maintenance – Ajout du matériel + Enseigne + Ville 
+Ex : Maintenance Imprimante Ticket – LA FLAMME MARSEILLE 
+     -Numéro d’incident client : Présent dans l’objet du mail (Les chiffres au tout début) sinon dans le mail au niveau **Numéro d’incident ****Innovorder** 
+     -Problématique : On recopie tout ce qui est noté dans le mail au niveau de **Problématique constaté sur site**
+     -Origine : **Email**
+
+*MATERIEL 
+     -Besoin de matériel ? : A mettre sur **Oui**, uniquement si IRIS doit envoyer des pièces (Si on a mis **Intervention AVEC pièces expédiées par IRIS**** **dans **Sous-type**).
+     -Pièce(s) : A remplir uniquement si on a mis Oui dans Besoin de matériel ?
+Faire la recherche de la pièce, on prend le bon stock et mettre la quantité si nécessaire
+
+*Livraison (A remplir si on envoie du matériel)
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Pudo** 
+
+*Intégration à faire : On sélectionne en fonction s’il y a besoin de configurer un matériel avant l’envoi
+
+*Retour de pièces : On sélectionne en fonction s’il y a besoin d’un retour du matériel
+
+*INTERVENTION SUR SITE : On laisse sur **Oui**
+
+*Planification : 
+     -Prise de RDV ? : On laisse sur **Non**
+     -Date limite : On choisit la date et l’heure si on a mis **Date imposée** sinon on laisse ce qui est écrit si on a choisi **GTI 1J (5/7)** dans NIVEAU DE SERVICE
+
+*Consignes et mission :
+     -Nombre de techniciens : Précisé dans le mail au niveau de **Nombre de techniciens nécessaires pour réaliser  l’intervention**
+     -Durée : Indiquée dans le mail au niveau de **Durée estimée de l’intervention** 
+     -Consignes particulières de planification : On met les informations qui pourraient être utile pour la planification (Ex : Horaires qu’il ne faut pas intervenir ou jour d’ouverture) etc…** **
+     -Travail attendu par le(s) tech. : Précisé dans le mail au niveau de **Description du travail attendu par le technicien** 
+     -Technicien anglophone : **Non** si intervention en France / **Oui** si intervention hors de la France
+     -Autre outillage spécifique : Indiqué dans le mail au niveau de **OUTILS A PREVOIR** mais ne pas mettre le matériel que l’on envoie
+     -Procédure : On choisit **Oui**
+     -Lien de la procédure : On met la procédure qui est adaptée au problème sur site via le Token présent dans le Drive (Procédure terrain) 
+     -Validation de l’intervention : On met sur **Client**
+     -Téléphone/Contact pour la validation : On met le téléphone du support qui est présent dans le mail
+
+On n’oublie pas de mettre la ou les pièces jointes du mail dans le ticket PIVOT au niveau de **Documents**
+
+IMAC FRANCE (=Installation ou Démontage ou Fermeture mais que en France)
+
+On remplit le ticket en fonction des informations
+
+IMAC DOM-TOM  (=Installation ou Démontage ou Fermeture mais que dans les DOM-TOM)
+
+On remplit le ticket en fonction des informations
+
+LOGISTIQUE FRANCE 
+
+On remplit le ticket en fonction des informations
+
+On n’oublie pas de mettre la ou les pièces jointes du mail dans le ticket PIVOT au niveau de **Documents**
+
+On fait attention s’il y a du  retour de matériel et si oui alors on fait attention à l’endroit où on doit le renvoyer.

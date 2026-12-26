@@ -1,0 +1,66 @@
+AEMSOFT
+
+*Client : AEM SOFTS
+
+*SITE D’INTERVENTION 
+     -Enseigne : Présent dans le mail au niveau de **Site concerné par l’intervention**
+     -Adresse : Présent dans le mail au niveau de **Site concerné par l’intervention**
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le mail au niveau de **Site concerné par l’intervention**
+     -Ville : Présent dans le mail au niveau de **Site concerné par l’intervention**
+     -Pays : Toujours **France**
+**     **-Code Site : Présent dans le mail au niveau de **Site concerné par l’intervention**** **(En général, à côté de l’enseigne et sur 4 chiffres)
+
+*CONTACT
+ Remplir les champs en fonction des informations dans le mail au niveau de **Pers. A contacter**
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*Contrat 
+Sélectionner le seul contrat
+
+*Typologie 
+     -Type : On sélectionne en fonction de ce qui est noté dans le mail au niveau de **Type**. Si rien n’est indiqué dans le mail, on met **Intervention J+1**
+     -Sous-type : On sélectionne en fonction de ce qui est noté dans le mail au niveau de Sous-Type (**Intervention AVEC pièces expédiées par AEM** ou **Intervention AVEC pièces expédiées par IRIS** ou **Intervention SANS pièces**)
+     -NIVEAU DE SERVICE : On laisse **Date imposée** si on a mis Intervention date imposée dans Type sinon on met **GTI 1J (5/7)** si on a mis Intervention J+1 dans Type
+
+*DETAILS
+     -Type de ticket : **Incident = Panne** & **Demande = Installation d’un nouveau matériel**
+     -Intitulé : **BDC** (Numéro du Bon de commande présent dans l’objet du mail) – Ajout de l’information présent dans le mail au niveau de **Objet de l’intervention** 
+Ex : BDC 7732 – Echange PC + transfert de données
+     -Numéro d’incident client : On met uniquement le numéro du bon de commande présent dans l’objet du mail
+     -Problématique : On recopie tout ce qui est noté dans le mail au niveau de **I****NSTRUCTION TECH:**     -Origine : **Email**
+
+*MATERIEL 
+     -Besoin de matériel ? : A mettre sur **Oui**, uniquement si IRIS doit envoyer des pièces (Si on a mis **Intervention AVEC pièces expédiées par IRIS**** **dans **Sous-type**.
+     -Pièce(s) : A remplir uniquement si on a mis Oui dans Besoin de matériel ?
+Faire la recherche de la pièce et mettre la quantité si nécessaire
+
+*Livraison (A remplir si on envoie du matériel)
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Pudo** 
+
+*Intégration à faire : On sélectionne en fonction s’il y a besoin de configurer un matériel avant l’envoi
+
+*Retour de pièces : On sélectionne en fonction s’il y a besoin d’un retour du matériel
+
+*INTERVENTION SUR SITE : On laisse sur **Oui**
+
+*Planification : 
+     -Prise de RDV ? : On laisse sur **Non**
+     -Date limite : On choisit la date et l’heure si on a mis **Date imposée** sinon on laisse ce qui est écrit si on a choisi **GTI 1J (5/7)** dans NIVEAU DE SERVICE
+
+*Consignes et mission :
+     -Nombre de techniciens : Précisé dans le mail si pas indiquer alors on met 1
+     -Durée : Indiquée dans le mail au niveau de **INSTRUCTION TECH :**
+     -Consignes particulières de planification : On laisse ce qui est noté et on ajoute le numéro de suivi du colis qui est présent dans le mail au niveau de **Lien de suivi du colis UPS**
+     -Travail attendu par le(s) tech. : On laisse ce qui est noté et on ajoute ce qui est dans le mail au niveau de **INSTRUCTION TECH:** + on ajoute le numéro de suivi du colis qui est présent dans le mail au niveau de **Lien de suivi du colis UPS**** **+ on ajoute le matériel envoyé par le client qui est présent dans le mail au niveau de **Matériel envoyé par UPS :**
+     -Technicien anglophone : **Non** si intervention en France / **Oui** si intervention hors de la France
+     -Autre outillage spécifique : Indiqué dans le mail au niveau de **OUTILS A PREVOIR** mais ne pas mettre le matériel que l’on envoie
+     -Procédure : On choisit **Oui**
+     -Lien de la procédure : On vérifie que la procédure est présente et 1 seule fois. Si plusieurs fois, alors on supprime pour qu’il ne reste qu’1 procédure
+     -Validation de l’intervention : On laisse sur **Client**
+     -Téléphone/Contact pour la validation : On vérifie qu’il y a bien le numéro
+
+On n’oublie pas de mettre la ou les pièces jointes du mail dans le ticket PIVOT au niveau de **Documents**

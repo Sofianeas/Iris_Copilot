@@ -1,0 +1,17 @@
+REFERENCES QUI PEUVENT AIDER : 
+
+LOG-CARTON : Ce sont des cartons vides. Ils sont utilisés lors de démontage par exemple.
+Il existe différentes tailles. Si rien n’est noté dans le mail, on prendra la taille standard qui 50x50x50.
+Pour la quantité, ça sera à vous de juger.
+
+LOG-CALAGE_KRAFT : C’est ce que l’on met dans le carton pour éviter que le matériel casse.
+On met la quantité en fonction du matériel et du nombre de carton.
+Le calage n’est pas très grand et pour 1 carton classique avec du matériel, il faut compter environ 10 calage Kraft
+
+LOG-FILM_BULLES : C’est du film qui est utilisé pour que les cartons ne bougent pas sur un  palette ou pour filmer un écran par exemple ou autre matériel
+
+LOG-RAMASSAGE = Quand on doit envoyer un transporteur pour récupérer le matériel sur site (Ex : Palette ou plusieurs cartons) ou le renvoie du matériel vers le Siège (Par exemple)
+
+LOG-BT-RETOUR = Quand il faut un bon de retour
+
+Par contre si on envoie une pièce et dans le ticket PIVOT, on a mis Retour de pièces alors on ne fait pas LOG-BT-RETOUR

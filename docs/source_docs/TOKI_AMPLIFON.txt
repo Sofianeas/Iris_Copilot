@@ -1,0 +1,27 @@
+Si Support Tehcnicien : 
+
+Etape 1: Numéro intervention sur réseau
+
+En cas d'intervention sur le réseau, il faudra obligatoirement contacter la ligne rouge Meraki au 01.70.97.85.55
+
+Sinon Si : Traitement d'une demande par mail
+
+
+Etape 1: Traitement d'une demande par mail
+
+Réception d'un mail sur la boite sav 
+
+
+
+Création du ticket dans PIVOT en saisissant le code site YYY et choisissant le client AMPLIFON
+
+Contrat: IMAC
+
+Des modèles d'incident ont été créés suivant les différentes demandes que nous recevrons:
+
+expédition matériel sans intégration:  BDC XXX (numéro du bon de commande) - envoi x typemateriel 
+expédition d'un pc dell avec intégration: changement poste XXX - envoi PC DELL
+intervention sur site: BDC XXXX - intervention sur site Xh ou Demi-journée ou Journée
+intervention pour imprimante:   BDC XXXX - installation Epson avec/sans reprise   
+bien faire attention à la reprise d'imprimante -> si - 30kg, le tech reprend l'imprimante en panne; si +30kg (RICOH 305, 306 , 307 imprimante de plus de 30kg), reprise par palette par transporteur -> prévenir Nicolas Vaduret et Philippe Guiral
+Bien faire les modifications nécessaires (adresse de livraison, date de livraison, intitulé, travail attendu par le tech, etc...)

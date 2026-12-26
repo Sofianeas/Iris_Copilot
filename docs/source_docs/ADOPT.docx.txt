@@ -1,0 +1,72 @@
+ADOPT
+
+*Client : ADOPT
+
+*SITE D’INTERVENTION 
+     -Enseigne : ADOPT
+     -Adresse : Présent dans le mail au niveau de **Adresse**** d’intervention**
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le mail au niveau de **Adresse d’intervention**
+     -Ville : Présent dans le mail au niveau de **Adresse d’intervention**
+     -Pays : Présent dans le mail au niveau de **Pays**
+
+*CONTACT
+ Remplir les champs en fonction des informations dans le mail au niveau de **Contacts**
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*CONTRAT
+Sélectionner le Contrat en fonction de la demande : 
+     -On Demand France : Pour la France
+     - On Demand Espagne/Pologne : Pour l’Espagne ou la Pologne
+     - On Demand Belgique : Pour la Belgique
+     - On Demand Italie : Pour l’Italie
+     - Installation Boîtier CATO (Projet) : Pour l’installation de boîtier CATO (Si demande de ce genre, voir avec Anne ou David via Teams dans conversation CDS Alger)
+
+*Typologie 
+Sélectionner le type : 
+Seulement pour le France, on choisit Maintenances ou Installation : Information présente dans le mail au niveau de **Type de demande**
+Pour les 4 autres Contrats, c’est toujours Installation (Seul choix possible)
+
+*DETAILS
+     -Type de ticket : **Incident = Panne** & **Demande = Installation d’un nouveau matériel**
+     -Intitulé : **Objet du mail**
+     -Problématique : Présent dans le mail au niveau de **Intitulé**** de la demande**
+     -Origine : **Email**
+
+*MATERIEL
+Si France : 
+     -Besoin de matériel ? : A mettre sur **Oui**, si on doit envoyer des câbles 
+     -Pièce(s) : A remplir uniquement si on a mis Oui dans Besoin de matériel ?
+Faire la recherche de la pièce et mettre la quantité si nécessaire :
+Si câble réseau, on saisit dans Rechercher une pièce la référence suivante **CAB-RJ-CAT6** puis on sélectionne la longueur qui est notée dans le mail et si la couleur n’est pas indiquée, alors on choisit celle que l’on veut (De préférence Gris, Noir ou Blanc et que la Quantité n’est pas à 0)
+
+Si Belgique : On demande au **Responsable de Compte** si on doit envoyer le matériel ou pas
+
+Si hors de France : On n’envoie pas de matériel mais on ajoute le matériel nécessaire dans **Autre outillage spécifique**
+
+*Livraison (A remplir si on envoie du matériel)
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Pudo** 
+
+*Intégration à faire : On laisse sur **Non**
+
+*Retour de pièces : On laisse sur **Non**
+
+*INTERVENTION SUR SITE : On laisse sur **Oui**
+
+*Planification : 
+     -Prise de RDV ? : On laisse sur **Non**
+     -Date limite : On choisit la date et l’heure en fonction du mail (Noté dans le mail au niveau de **Date et heure / période d’intervention souhaitée ?**)
+
+*Consignes et mission :
+     -Nombre de techniciens : Précisé dans le mail si pas indiquer alors si écran à partir de  43’’ = 2 techniciens
+     -Durée : Indiquée dans le mail au niveau de **Durée d’****interveniton**
+     -Travail attendu par le(s) tech. : Recopier ce qui est indiqué dans le mail au niveau de **Description de l’intervention **+ **Téléphone**
+     -Technicien anglophone : **Non** si intervention en France / **Oui** si intervention hors de la France
+     -Autre outillage spécifique : Indiqué dans le mail au niveau de **Besoin de matériel spécifique** mais ne pas mettre le matériel que l’on envoie
+     -Procédure : On choisit **Oui**
+     -Lien de la procédure : On vérifie que la procédure est présente et 1 seule fois. Si plusieurs fois, alors on supprime pour qu’il ne reste qu’1 procédure
+     -Validation de l’intervention : On laisse sur **Client**
+     -Téléphone/Contact pour la validation : On vérifie qu’il y a bien les numéros

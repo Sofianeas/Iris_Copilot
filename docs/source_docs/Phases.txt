@@ -1,0 +1,186 @@
+AF-010 — Préparation de la Phase 4
+1. Objectif
+
+Valider que l'ensemble des fondations architecturales est suffisamment mature pour engager l'implémentation des Workflows métier sans remettre en cause les décisions prises durant la Phase 3.
+
+AF-010 constitue le point de transition entre la conception de l'architecture et son exploitation.
+
+2. État officiel du Framework
+
+À l'issue de la Phase 3, les composants suivants sont considérés comme stables.
+
+Fondations métier
+✅ MailAnalysisRequest
+✅ MailAnalysisResult
+✅ MailAnalysisService
+Framework Agents
+✅ BaseAgent
+✅ AgentRequest
+✅ AgentResult
+✅ Harmonisation des 12 agents
+✅ Adaptateurs de compatibilité
+Framework Rules
+✅ BaseRule
+✅ Harmonisation des Rules
+✅ Compatibilité avec le Rule Engine existant
+Infrastructure
+✅ BaseRepository
+✅ BaseProvider
+✅ Registry Pattern
+Gouvernance
+✅ Certification
+✅ Observabilité
+✅ Standards de développement
+✅ Architecture des contrats
+✅ Architecture de configuration
+✅ Architecture des ressources
+Workflows
+✅ Vision
+✅ Contrats
+✅ Cycle de vie
+✅ Catalogue
+✅ Orchestration
+3. Objectifs de la Phase 4
+
+La Phase 4 n'a plus vocation à créer des fondations.
+
+Son objectif est de mettre en œuvre les capacités prévues par l'architecture.
+
+Les développements devront exclusivement s'appuyer sur les composants validés lors de la Phase 3.
+
+4. Ordre recommandé d'implémentation
+
+L'ordre suivant minimise les risques et maximise la réutilisation.
+
+Étape 1 — Documentation Workflow
+
+Premier Workflow implémenté.
+
+Objectifs :
+
+valider BaseWorkflow ;
+valider WorkflowRequest / WorkflowResult ;
+valider Repository / Provider ;
+tester l'orchestration complète.
+Étape 2 — Historique Workflow
+
+Réutilisation de :
+
+BaseWorkflow ;
+Registry ;
+Repository.
+
+Ajout des premières capacités de persistance.
+
+Étape 3 — Mémoire Workflow
+
+Introduction de :
+
+recherche sémantique ;
+vectorisation ;
+Providers IA.
+
+Première utilisation intensive des Providers.
+
+Étape 4 — Recherche Workflow
+
+Dernier Workflow.
+
+Réutilisation maximale de tous les composants précédents.
+
+5. Critères d'entrée d'un Workflow
+
+Avant toute implémentation :
+
+contrat défini ;
+responsabilités validées ;
+dépendances identifiées ;
+critères de certification connus ;
+observabilité prévue.
+6. Critères de sortie
+
+Un Workflow est considéré terminé lorsqu'il :
+
+respecte BaseWorkflow ;
+passe la certification ;
+produit les événements d'observabilité attendus ;
+ne casse aucun contrat existant ;
+est documenté.
+7. Règles de développement
+
+Chaque nouvelle implémentation devra respecter :
+
+les Standards de développement (P3-450) ;
+les principes fondamentaux (SD-001 à SD-008) ;
+les règles de gouvernance ;
+la compatibilité ascendante.
+8. Stratégie d'intégration
+
+Les Workflows seront intégrés progressivement.
+
+Aucun développement massif.
+
+Chaque Workflow suivra le cycle :
+
+Architecture validée
+        ↓
+Implémentation
+        ↓
+Tests
+        ↓
+Revue architecturale
+        ↓
+Certification
+        ↓
+Intégration
+
+Ainsi, chaque composant est validé avant que le suivant ne commence.
+
+9. Objectif produit
+
+À la fin de la Phase 4, le Framework devra être capable de :
+
+analyser un ticket ;
+enrichir les informations métier ;
+appliquer les recommandations des Rules ;
+rechercher des connaissances ;
+consulter l'historique ;
+exploiter une mémoire technique ;
+documenter automatiquement les interventions.
+10. Vision Phase 5
+
+La Phase 5 ne constituera plus une évolution de l'architecture, mais une montée en capacité du produit.
+
+Les principaux axes seront :
+
+amélioration continue des Workflows ;
+optimisation des performances ;
+enrichissement des connaissances ;
+nouveaux Agents clients ;
+nouveaux Providers ;
+automatisation supervisée.
+
+L'objectif à moyen terme, déjà inscrit dans la vision du projet, est de faire évoluer IRIS vers un assistant opérationnel autonome sous supervision humaine. Les décisions à impact métier resteront soumises à validation, mais le système devra être capable de préparer, coordonner et exécuter de manière autonome les tâches répétitives à faible risque, en s'appuyant sur les fondations architecturales établies durant les Phases 3 et 4.
+
+Décision d'Architecture
+
+À l'issue d'AF-010, la Phase 3 est officiellement clôturée.
+
+Toute évolution des fondations (contrats, couches, Registry Pattern, gouvernance, architecture des Workflows) devra désormais être justifiée par un besoin concret, documentée via une revue architecturale et préserver la compatibilité ascendante.
+
+Bilan
+
+Avec AF-010, vous disposez désormais d'un cycle complet :
+
+Phase 1 : Vision et cadrage.
+Phase 2 : Construction du Framework.
+Phase 3 : Stabilisation et gouvernance de l'architecture.
+Phase 4 : Implémentation progressive des capacités métier.
+Phase 5 : Évolution vers une plateforme intelligente et, à terme, un agent autonome supervisé.
+
+Je considère que l'architecture est désormais suffisamment mature pour supporter plusieurs années d'évolution sans remise en cause majeure des fondations, ce qui était l'objectif principal de cette Phase 3.
+
+Modifications de fichiers :
+
+Aucun fichier créé.
+Aucun fichier modifié.

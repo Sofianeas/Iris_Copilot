@@ -1,0 +1,62 @@
+AXE E-SANTE
+
+Utiliser la pièce jointe du mail au format Excel
+
+*N°Client : DIFFME21
+
+*SITE D’INTERVENTION 
+     -Enseigne : Présent dans le mail ou dans la pièce jointe Excel au niveau de **Adresse**** **
+     -Adresse : Présent dans le mail ou dans la pièce jointe Excel au niveau de **Adresse**
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le mail ou dans la pièce jointe Excel au niveau de **Adresse**
+     -Ville : Présent dans le mail ou dans la pièce jointe Excel au niveau de **Adresse**
+     -Pays : Toujours **France**
+
+*CONTACT
+ Remplir les champs en fonction des informations dans la pièce jointe Excel au niveau de **Adresse**
+
+*Type d’intervention
+Sélectionner toujours **Contrat**
+
+*Contrat 
+Sélectionner le seul contrat
+
+*Type : Sélectionner en fonction de la demande 
+Installation = Nouveau matériel
+Remplacement = On remplace le matériel qui est cassé sur site
+
+*Intitulé : Remplacement ou Installation (En fonction de ce que l’on a mis dans Type) + Ce qui est noté dans la Pièce jointe Excel au niveau de **Intitulé**** de la demande** 
+Ex : Remplacement – Clinique des Cèdres - PARIS
+
+*Problématique : Noter ce qui est écrit dans la pièce jointe Excel du mail au niveau de **Description complète de la demande (Installation, intervention, …)**
+
+*Origine : Email
+
+*Besoin de matériel : A voir en fonction de ce qui est dit dans la pièce jointe Excel du mail au niveau de **Besoin de matériel (oui / non)**
+
+*Pièce(s) : A commander uniquement si demandé par le client
+
+*Envoi de la pièce par : Choisir **IRIS** uniquement si on envoie des pièces
+Si le client envoie des pièces, on ne sélectionne rien
+
+*Destination : A mettre sur **PUDO** si on envoie les pièces sauf si le client demande de livrer les pièces chez le client
+
+*Intégration à faire : A choisir si on envoie du matériel **ET** que c’est demandé par le client
+
+*Retour de pièces : Choisir en fonction de ce qui est demandé par le client
+
+*Planification 
+     -Prise de RDV :  Choisir en fonction de ce qui est demandé par le client
+Mais bien souvent Non
+     -Date limite : A remplir si indiqué dans la pièce jointe Excel du mail au niveau de **Date et heure ****d’intervention souhaitée**
+     -Contrainte : A remplir si une date et/ou heure a été fixée 
+
+*Consignes et mission
+     -Nombre de technicien : Indiqué dans la pièce jointe Excel du mail au niveau de **Temps estimé sur place pour l’intervention**
+     -Durée : Indiqué dans la pièce jointe Excel du mail au niveau de **Temps estimé sur place pour l’intervention**
+     -Travail attendu par le(s) tech. : On laisse ce qui a écrit et on ajoute les champs suivants du fichier Excel en pièce jointe du mail : **Description complète de la demande** + **Besoin de matériel** + **Y a-t-il des accessoires à récupérer…** + **Commentaire si besoin** + **Documents à joindre**
+     -Autre outillage spécifique : A remplir avec les informations de la pièce jointe Excel du mail au niveau de **Matériel spécifique nécessaire**
+     -Procédure ? : Oui
+     -Lien de la procédure : On vérifie bien qu’il y a une procédure. Sinon on l’ajoute en faisant un Token depuis le Drive (Procédure terrain)
+
+Ne pas oublier de mettre toutes les pièces jointes du mail dans le ticket PIVOT au niveau de Documents

@@ -1,0 +1,101 @@
+Matériel : 
+
+Type de caisse chez Maxizoo
+
+
+Etape 1: Type de caisse chez Maxizoo
+
+
+Pour les caisses No. 1 à 4:
+
+ o   KS 6615 - vieux modèle
+
+ o   KS 7515 - vieux modèle
+
+ o   XT 3815 - nouveau/récent modèle
+
+ Pour les caisses No. 8 (mini till)
+
+ o   KS 7212
+
+ Si  le vieux modèle de caisse est présent dans les stocks, envoyer ces modèles jusqu'à épuisement.
+
+Pour tout remplacement par un nouveau modèle, la caisse part de PosService à Hagen.
+
+
+Traitement d'une demande
+
+
+Etape 1: Traitement d'une requête maintenance
+
+
+réception d'un mail dans la boite SAV de la part de Pos Service.
+
+POS Service regroupe les enseignes Geox, I am, Six, Maxi Zoo, Superdry, Gemo, etc...
+
+Dans l'intitulé de la requête un code à trois lettres peut nous permettre de connaitre d'avance le nom de l'enseigne :
+
+fre = maxi zoo
+bee = I Am ou Six
+geo = Geox
+autres codes possibles = ape, xpl, sup.... 
+
+
+1 - Regarder dans le descriptif, l'enseigne concernée (Ne pas oublier de le rajouter dans le site d'intervention)
+
+2 - Remplir le champ "Site d'intervention" et indiquer le code magasin FRE **** dans le champ "Code site" (Ne pas mettre les lettres)
+Le numéro de code magasin se situe dans le titre, ou à la fin du 1er paragraphe de la description (storenumber)
+
+3.1 - S'il s'agit d'un Maxi Zoo, nous ne gérons plus le stock matériel > passer l'intervention en En cours - SANS pièce avec inter à partir de 10h00 (pour un remplacement d'onduleur: prise de rdv avant ouverture et mise du dossier en attente)
+/!\ S'il s'agit d'une installation nouveau magasin pour Maxi Zoo, voir Etape 2
+
+
+
+noter en consigne planification:
+
+« Vérifier le tracking du colis envoyé par le client avant de planifier l’intervention pour confirmer la livraison du matériel »
+
+Les informations de tracking se trouvent dans la partie "PARTNER COMMENTS" du tableau reçu.
+
+
+3.2 - S'il s'agit d'autre enseigne > passer l'intervention en En cours - sans pièce
+
+Choix du contrat : MAINTENANCE
+
+
+Etape 2: Installation MaxiZoo
+
+
+Pour une demande concernant une installation MaxiZoo, il faudra prendre le contrat IMAC 
+
+Pas besoin de pièce
+
+Mettre le Nombre de techniciens : 2 techniciens  et la Durée de l'intervention : 7 heures 
+
+
+Etape 3: démontage Geox
+
+
+Pour un démontage GEOX, Prendre le contrat IMAC.
+
+Il n'y a pas besoin d'envoyer des cartons, tout sera sur place.
+
+Prévoir 1 technicien et 2h00 d'intervention.
+
+prévoir un technicien anglophone
+
+pas de procédure
+
+
+Etape 4: réinstallation Geox
+
+
+
+Pour une installation GEOX, prendre le contrat IMAC
+prévoir 1 technicien pour 4h00 d'intervention
+
+Demander un technicien anglophone
+
+procédure: https://drive.reload.iris-info.com/front/token/1634631c7abf396da3ff57a47b251928
+
+mettre le numéro client à appeler pour la validation d'intervention.

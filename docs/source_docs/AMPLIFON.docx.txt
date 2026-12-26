@@ -1,0 +1,104 @@
+AMPLIFON
+
+*Client : AMPLIFON
+*Code site : Présent dans le mail au niveau de l’adresse de livraison (En général à la fin de l’adresse et sur 3 chiffres)
+On sélectionne le site puis le contact puis **Valider**
+
+*Modèles d’incidents pour ce client :
+On choisit en fonction de la demande :
+-Expédition matériel sans intégration : BDC XXX – envoi x typemateriel
+-Expédition d’un PC Dell avec intégration : BDC XXX – envoi PC DELL
+-Intervention sur site : BDC XXXX – intervention sur site Xh ou Demi-journée ou Journée
+ -Intervention pour imprimante : BDC XXXX – installation Epson avec/sans reprise
+Puis on clique sur le petit logo  afin que tout se remplit automatiquement** **
+
+**A) Expédition matériel sans intégration**
+*DETAILS
+     -Intitulé : **BDC** (Numéro du Bon de commande présent dans l’objet du mail) – Ajout de la quantité de matériel + Matériel en question 
+Ex : BDC 4866 – envoi 2 Ecrans DELL 
+     -Numéro d’incident client : On met uniquement le numéro du bon de commande présent dans l’objet du mail
+     -Consigne CDS : On lit pour être sûr et on s’adapte en fonction de la demande
+
+*MATERIEL 
+     -Pièce(s) : A remplir selon la pièce demandée - Faire la recherche de la pièce et mettre la quantité indiquées dans le mail
+
+*Livraison 
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Client** 
+     -Envoi Express : **Oui** 
+     -Adresse : On clique sur le petit logo  
+     -Contact : On clique sur le petit logo 
+
+S’il y a une pièce jointe dans le mail, on la met dans le ticket PIVOT au niveau de Documents.
+
+**B) Expédition d’un PC Dell avec intégration**
+*DETAILS
+     -Intitulé : **Changement poste **+ Informations dans l’objet du mail 
+Ex : Changement Poste Cabine FR7675002D
+     -Numéro d’incident client : On met uniquement le numéro du bon de commande présent dans l’objet du mail
+
+*Problématique 
+On copie l’ensemble du mail
+
+*Consigne CDS : On lit pour être sûr et on s’adapte en fonction de la demande
+
+*MATERIEL 
+     -Pièce(s) : Faire la recherche de la pièce et mettre la quantité à 1 si dans le mail il y a 1 PC à remplacer
+
+*Livraison 
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Client** 
+     -Envoi Express : **Oui** 
+     -Adresse : On clique sur le petit logo  
+     -Contact : On clique sur le petit logo 
+
+S’il y a une pièce jointe dans le mail, on la met dans le ticket PIVOT au niveau de Documents.
+
+**C) Intervention sur site**
+*DETAILS
+     -Intitulé : **BDC** (Numéro du Bon de commande présent dans l’objet du mail) **–** **intervention sur site** Xh ou Demi-journée ou Journée (On efface ce qui nous intéresse pas et si c’est en heure « h » alors on met le nombre d’heure qu’il souhaite à la place du x 
+Ex : BDC 4575 – intervention sur site 1h
+     -Numéro d’incident client : On met uniquement le numéro du bon de commande présent dans l’objet du mail
+
+*Problématique 
+On copie l’ensemble du mail
+
+*Consigne CDS : On lit pour être sûr et on s’adapte en fonction de la demande
+
+*Consignes et mission 
+     -Nombre de technicien : On met le nombre de technicien indiqué dans le mail
+     -Durée : On met la durée de l’intervention indiquée dans le mail
+     -Travail attendu par le(s) tech. : On recopie l’intégralité du mail
+     -Autre outillage spécifique : On met en fonction de ce qui est indiqué dans le mail
+     -Téléphone/Contact pour la validation : On vérifie que c’est la même chose que dans le mail et si ce n’est rien indiqué dans le mail alors on laisse ce qui est écrit
+
+S’il y a une pièce jointe dans le mail, on la met dans le ticket PIVOT au niveau de Documents.
+
+**D) Intervention pour imprimante**
+
+*DETAILS 
+     -Intitulé : **BDC** XXXX (Numéro du bon de commande indiqué dans l’objet du mail) **– installation Epson** avec/sans (On efface celui qui ne nous intéresse donc on garde celui qui est indiqué dans le mail) **reprise**
+Ex : BDC 4715 – installation Epson avec reprise   
+     -Problématique : On vient mettre les infos du mails à savoir Installation imprimante et indiquer s’il y a une reprise ainsi que la marque et le modèle de l’imprimante
+Ex : Installation imprimante avec reprise de l’imprimante de +30Kg / Ricoh 305 à reprendre
+Pour info : Ricoh 305, 306 ou 307 = imprimante de plus de 30kg 
+
+*Consigne CDS : On lit pour être sûr et on s’adapte en fonction de la demande
+
+*Commentaire interne logistique : (Si imprimante plus de 30Kg) On note : reprise ancienne imprimante >30Kg prévenir NVA + PGU
+
+*MATERIEL 
+     -Pièce(s) : A remplir en fonction des pièces nécessaires et des quantité indiquées dans le mail
+Faire la recherche de la pièce et mettre la quantité si nécessaire
+Si Demande imprimante neuve = Stock CONSIGNATION
+Si Demande imprimante reconditionnée = Stock SPARE
+
+*Livraison 
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination + Adresse de livraison : En fonction de ce qui est noté dans le ticket 
+
+*Prise de RDV ? : On met sur Non sauf contre-indication dans le mail
+
+*Travail attendu par le(s) tech : On va juste modifier les XXXXXX par la marque et le modèle de l’imprimante
+
+S’il y a une pièce jointe dans le mail, on la met dans le ticket PIVOT au niveau de Documents.

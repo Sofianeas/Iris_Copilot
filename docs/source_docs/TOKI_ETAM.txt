@@ -1,0 +1,343 @@
+Comment traiter une requête SUISSE ?
+
+traitement d'une demande
+
+Réception de ticket via mails normés par MODIS qui se charge du N0 (mapping réalisé par Joseph) pour intégration dans FootPrints
+Traitement SANS contre-appel .
+ETAM: caisse et périphériques
+OBLIGATION de renseigner les typologies GROUPE ETAM (définies sur un modèle similaire à celui des TPE SMCP sans pour autant être identique) jusqu’à la sous catégorie (4 niveaux) car un descriptif se met en automatique (D'où l'importance de bien sélectionner la bonne typologie)
+Le partenaire suisse a un stock de matériel chez lui.
+noter en plus dans le descriptif:  Appel obligatoire au support Modis au +33 1 70 48 98 91 pour valider l’intervention
+Passer le dossier en 59 sans pièce en n'oubliant pas de mettre le TOKEN : https://drive.reload.iris-info.com/front/token/600101118e01e50208735de54e051d98
+
+
+Partie Mobilité : 
+
+
+Intitulé : 				
+douchette Zebra	:
+
+gestion des demandes
+
+
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration + envoi avec swap transporteur
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+commande du matériel demandé par Akkodis
+Si envoi d'une douchette RFD 4031; il faudra envoyer en plus la batterie (CETAACC-BATTERIE-RFD403)
+
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+mettre la PJ dans le ticket
+
+Attention s'il y a perte ou vol, ne pas demander de swap ups
+
+
+
+Si envoi d'une batterie (CETAACC-BATTERIE-RFD403), on ne met pas de SWAP transporteur car il s'agit d'un consommable et donc on ne récupère pas l'ancienne batterie.
+	
+écran SCO KIOSK	:
+
+gestion des demandes
+
+
+
+
+
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration
+
+Possibilité d'intervention site - sur demande d'AKKODIS
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+Références écran SCO Kiosk :
+
+* CETAECR-SCO-KIOSK-15P - ECRAN SCO KIOSK ELO I-SERIES 15'' – CONSIGNATION – ETAM
+
+CETAALI-ECRAN-KIOSK - ALIM POUR ECRAN KIOSK - CONSIGNATION – ETAM
+mettre la PJ dans le ticket
+
+si envoi unique:
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+si intervention site:
+
+mise en 59 / 1 technicien / 1h / GTR1J (6/7) - mettre le token correspondant	
+	
+imprimante pathfinder	:
+
+gestion des demandes
+
+
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration + envoi avec swap transporteur
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+commande du matériel demandé par Akkodis
+
+Références imprimante pathfinder :
+
+CETAIMP-6140-PATHFINDER - IMPRIMANTE 6140-PATHFINDER SANS CHARGEUR – CONSIGNATION - ETAM
+CETAALI-CHARGEUR-IMP-PATHFINDER - CHARGEUR PR IMP PATHFINDER MONARCH 9462+ALIM - CONSIGNATION – ETAM
+CETAETI-PATHFINDER -  ROULEAUX PATHFINDER – CONSIGNATION - ETAM
+CETAETI-RFID - ETIQUETTE RFID - CONSIGNATION – ETAM
+
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+mettre la PJ dans le ticket
+
+Attention s'il y a perte ou vol, ne pas demander de swap ups
+
+		
+IPAD + coque	:	
+
+gestion des demandes
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration + envoi avec swap transporteur
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+
+
+Références IPAD :
+
+CETATAB-A2602 - IPAD 9EME GENERATION - A2602 – SPARE
+
+CETAACC-COQUE-IPAD-9TH - COQUE IPAD AIR GEN 9TH 10,2'' – SPARE
+
+
+
+
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+mettre la PJ dans le ticket
+
+Attention s'il y a perte ou vol, ne pas demander de swap ups
+		
+serveur RFID	:
+
+gestion des demandes
+
+
+
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration
+
+Possibilité d'intervention site - sur demande d'AKKODIS
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+Référence serveur RFID :
+
+CETASRV-NUC8BEK - SERVEUR NUC NUC8BEK – CONSIGNATION – ETAM
+mettre la PJ dans le ticket
+
+si envoi unique:
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+si intervention site:
+
+mise en 59 / 1 technicien / 1h / GTR1J (6/7) - mettre le token correspondant
+			
+Smartphones Samsung :
+
+gestion des demandes
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration + envoi avec swap transporteur
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+Pour les smartphones, il y a une logique d’écoulement des modèles plus anciens en priorité 
+
+Bundle maintenance = Smartphone + verre trempé
+
+
+
+Références disponibles pour les smartphones :
+
+Configuration A52 :
+
+
+Si la demande initiale concerne un smartphone A52, nous devons impérativement envoyer le même modèle via la sélection de la référence suivante : 
+CETAMOB-SAMSUNG-A52-5G - SMARTPHONE SAMSUNG A52-5G – ETAM - SPARE
+
+
+Cette référence inclut l’ensemble des accessoires suivants :
+
+Telephone
+Verre trempé
+Coque
+Tour de cou
+
+Consigne client
+Merci de prioriser systématiquement les A52 sur chaque ticket de maintenance, y compris lorsque Akkodis demande un A54 ou un A56.
+
+
+
+
+
+ Configuration A54 :
+
+ CETAACC-VERRE-TREMPE-A54 - VERRE TREMPE SAMSUNG A 54 5G – SPARE – ETAM
+
+CETAMOB-SAMSUNG-A54-5G - SMARTPHONE SAMSUNG A54-5G – SPARE – ETAM
+CETAACC-COQUE-GALAXY-A54 - COQUE DE PROTECTION POUR SAMSUNG A54 – SPARE - ETAM
+CETAACC-FAIRPLAY-A54 - TOUR DE COU POUR COQUE SAMSUNG A 54 – SPARE – ETAM
+ Configuration A56 :
+
+CETATEL-A56-5G - TELEPHONE A56 5G – CONSIGNATION – ETAM
+
+CETAACC-VERRE-TREMPE-A56 - VERRE TREMPE POUR A56 – CONSIGNATION - ETAM
+CETAACC-COQUE-A56 - COQUE POUR A56 – CONSIGNATION – ETAM
+
+
+commande supplémentaire de la référence: LOG-SWAP-UPS  à mettre en cas de panne
+
+transporteur: AFFRETEMENT SANS
+
+mettre la PJ dans le ticket
+
+Attention s'il y a perte ou vol, ne pas demander de swap ups et mettre CLIENT SANS en transporteur
+
+				
+tabletop : 
+
+gestion des demandes
+
+
+
+
+
+
+
+Voici la liste des pays concernés : France, Espagne, Belgique, Pologne, Luxembourg, Suisse, Allemagne, Tchéquie
+
+Intégration
+
+Possibilité d'intervention site - sur demande d'AKKODIS
+
+noter le nom du matériel dans le champ "TAG" de footprints
+
+
+Références tabletop :
+
+CETALEC-RFID-WR1250IEXBFL - LECTEUR RFID CAENRFID DESKTOP – CONSIGNATION - ETAM
+CETAACC-VIS-BOIS-AGGLO - VIS BOIS AGGLO DIAM 4X20 FIXATION TABLETOP (A L'UNITE) – CONSIGNATION – ETAM
+mettre la PJ dans le ticket
+
+si envoi unique:
+commande supplémentaire de la référence: LOG-SWAP-UPS
+
+transporteur: AFFRETEMENT SANS
+
+si intervention site:
+
+mise en 59 / 1 technicien / 1h / GTR1J (6/7) - mettre le token correspondant
+
+		
+TPE : 
+
+TPE SCO
+
+Pour information, nous avons récupéré la partie maintenance des TPE SCO.
+
+Ainsi, si nous avons des demandes de maintenance sur des TPE SCO, nous devons bien intervenir : Modèle du TPE SCO = P400
+
+
+Partie TPE : 
+
+Comment obtenir le One Time Password lors d'un appel technicien pour le changement TPE ?
+
+One Time Password
+
+Lors de l'appel d'un technicien pour obtenir le One Time Password lors d''un changement TPE, il faudra :
+
+Se rendre sur le site Adyen
+Vérifier que Live (1) est bien sélectionné et non Test
+Mettre son Username (prénom.nom) (2) et cliquer sur Next (3)
+
+
+Renseigner dans le champ Account (1) ETAM et saisir son Password (2) puis cliquer sur Log In (3)
+
+
+Faire dérouler le menu Point of sale (1) puis choisir Terminals (2)
+Saisir le Serial number du nouveau TPE (Inscrit sur l'étiquette au dos) dans le champs Search device name or serial number (3) puis appuyer sur la touche Entrée
+Sélectionner le TPE concerné (4)
+
+Donner le One Time Password (1). Attention il y a un décompte, donc le technicien doit saisir ce password avant la fin du décompte sinon un nouveau sera généré
+
+
+Si le magasin ne correspond pas à celui destiné, voir Toki Ré-assignation du TPE
+
+
+Comment ré-assigner le bon magasin au bon TPE ?
+
+Ré-assignation du TPE
+
+Si le TPE n'est pas assigné au bon magasin, il faudra suivre le Toki One Time Password et une fois à la dernière étape du One Time Password, il faudra :
+
+Cliquer sur More options (1) puis Reassign (2)
+
+Comment traiter une requête FRANCE?
+
+Traitement d'une requête
+
+Réception de ticket via mails normés par MODIS qui se charge du N0 (mapping réalisé par Joseph) pour intégration dans FootPrints
+Traitement avec contre-appel sous 2 heures maximum, sinon escalade du ticket sans contre-appel (pas de contre appel pour les pannes TPE du type TAMPER/Mise en sécurité car résolution nécessairement via remplacement sur site)
+ETAM, UNDIZ, Maison 123 : TPE Adyen P400
+   LIVY : TPE V400M
+OBLIGATION de renseigner les typologies GROUPE ETAM (définies sur un modèle similaire à celui des TPE SMCP sans pour autant être identique) jusqu’à la sous catégorie (4 niveaux) car un descriptif se met en automatique (D'où l'importance de bien sélectionner la bonne typologie)
+Attention de bien commander l’ensemble des pièces nécessaires à l’intervention en fonction de la panne remontée (terminal, socle si applicable, alim, câble réseau, magic box)
+Passer le TPE à l'intégration.
+
+pour les calls déclenchés après 15h00 chez ETAM, privilégier l’expédition le jour même plutôt qu’une intégration qui pourrait être faite le lendemain. Il faudra juste préciser que l’intégration et personnalisation du TPE est à faire sur site, car non réalisée dans les locaux Iris.
+
+ 
+
+Magic Box et alim = stock consignation
+
+TPE = stock de spare
+
+

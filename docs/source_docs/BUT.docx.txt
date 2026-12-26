@@ -1,0 +1,30 @@
+BUT
+
+*Client : BUT
+*Code site : N° de magasin (Sur 3 chiffres)
+
+Pour le traitement voir TOKI
+
+BUTTraitement des demandesPuis sélectionner en fonction de la demande : 
+
+	-Matériel encaissement (Contrat MCO-Contrat de Maintenance)
+
+	-Onduleur (Contrat au Call Onduleur) 
+
+-Switch (Contrat au call Switch)
+
+Bien lire et être attentif
+
+Traitement sous 1 heure
+
+Ne pas oublier de mettre la procédure via le Token dans le Drive (Procédure Terrain)
+
+Pour info : 
+-Matériel d’encaissement : 
+     *Afficheur Client : Indiqué dans le mail sur matériel impacté Ecran 8 SAGA
+     *Caisse : Indiqué dans le mail sur matériel impacté TPV (Terminal Point de Vente)
+     *Imprimante Ticket : Indiqué dans le mail sur matériel impacté Epson TMH-6000
+
+-Switch : Indiqué dans le mail sur matériel impacté Switch
+
+-Onduleur : Indiqué dans le mail

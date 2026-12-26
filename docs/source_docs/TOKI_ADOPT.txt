@@ -1,0 +1,25 @@
+Etape 1: creation d'une demande
+
+Réception d'un mail dans la boite sav comprenant un tableau.
+Dans ce tableau tous les éléments y sont notés
+
+intitulé = intitulé de la demande
+
+type d'intervention : intervention SANS ou AVEC pièce suivant la demande. LE besoin de matériel est noté en bas du tableau
+
+nombre de technicien: 1
+Temps d'intervention: généralement noté dans le bas du tableau
+
+niveau de service = date et heure souhaitée
+
+descriptif = description de la demande + contacts téléphoniques + commentaire si besoin - à reporter dans le descriptif de l'incident
+
+
+
+si besoin de matériel (en France):
+
+- commander les cables RJ45 en consignation Irisi (ref au format CAB-RJ-CAT6-*M-*)
+
+- commander les vis M4x25 si demandé, ref B0CNL85C92
+
+si besoin de matériel autre pays que la France - le prestataire a le matériel  - voir avec le responsable de compte pour la Belgique

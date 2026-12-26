@@ -1,0 +1,44 @@
+Etape 1: Création du ticket
+
+
+INTER UNIQUEMENT EN FRANCE
+
+Réception de la demande par mail dans la boite sav.
+
+
+Ce client va nous envoyer des demandes d’intervention de maintenance sur l’environnement retail dans des points de vente de grande distribution alimentaire (20 à 30 par mois).
+
+Chaque demande comprend également une PJ (reprenant les informations du mail).
+
+Niveau de service: date imposée avec la date demandée par le client sinon GTR1J (5/7)
+
+mettre en consigne particulière: pas de RDV à prendre mais appeler le contact pour prévenir de la date du passage
+                                                   heure de planification: 9h-12h / 14h-17h
+                                                   J+1 à partir de la livraison du colis
+
+
+
+Descriptif: copier/coller du mail à partir de "instruction tech jusqu'au matériel envoyé" en enlevant le site et la pers à contacter (cadre rouge dans l'exemple ci-dessous).
+Ex:
+
+
+
+Ajouter en fin de descriptif:
+
+ATTENTION !
+
+L’appel au support AEM doit être fait à l’arrivée et à la fin de l’intervention.
+Si un bon de retour est fourni avec le colis, l’ancienne pièce doit être retournée en utilisant ce bon.
+Il faut TOUJOURS prendre des photos de l’intervention et les mettre dans la clôture.
+Pour tout souci non technique, merci d’appeler Amine sur +33 6 44 18 52 74
+
+
+Chaque intervention dure 1h en moyenne ; exception sur les interventions concernant les demandes de switchs ou serveur, pouvant durer 3 heures.
+
+niveau logistique :
+-    Le spare est envoyé par le client directement vers le site (lien tracking UPS dans le mail ci-dessous)
+-    Le matériel défectueux doit être déposé dans un dépôt UPS après intervention (bordereau fourni par le client dans le carton du spare).
+
+Inter sans pièce
+
+mettre le token présent dans le drive

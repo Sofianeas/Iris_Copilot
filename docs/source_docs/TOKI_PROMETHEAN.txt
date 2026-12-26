@@ -1,0 +1,203 @@
+Intervention Logistique : 
+
+Outil Prométhéan
+
+
+Etape 1: Connexion à l'outil Promethean
+
+L'outil Promethean est disponible à l'adresse suivante : http://promethean.reload.iris-info.com/login
+
+
+Id : iris@iris-info.com
+MdP : 123456
+
+Outil Prométhéan
+
+Crée le: 08/12/2021 10:56:55
+
+Crée par: Anne Lerosier
+
+Description/Résumé:
+
+Connexion, fonctionnement et modification de l'outil Promethean
+
+Modifié le: 11/07/2023 11:27:10
+
+Modifié par: David Kozak
+
+Pièces jointes:
+
+
+Pas de Note!
+Etape 2: Fonctionnement de l'outil
+
+
+Sur la page d'accueil choisir "Order history" :
+
+
+
+
+
+Faire une recherche sur le Numéro de série ou le Case number dans la barre de Recherche :
+
+
+
+
+Les différents statuts:
+- INBOUND : Ecran en attente de réception chez IRIS
+- REPAIRED : Ecran réparé remis en stock IRIS
+- SHIPPED : Ecran envoyé depuis IRIS vers un destinataire Promethean
+- AWAITING REPAIR : Ecran reçu chez IRIS en attente de réparation
+- REPAIR IN PROGRESS : Réparation en cours au labo
+- SCRAPPED : Ecran irréparable
+- WARNING : Attention particulière
+- OUTBOUND : Ecran sorti de chez Iris
+- TO SEND : Ecran à envoyer (suite à une demande d'enlèvement sur la boite SAV)
+
+ 
+
+
+Etape 3: Modification d'un statut pour enlèvement écran
+
+Pour modifier le statut d'un écran :
+
+   1. Cliquer sur le petit crayon tout à droite de la ligne du SN en question
+
+   2. La fiche de l’écran s'ouvre
+
+   3. On peut modifier le statut de l’écran (Ne pas oublier d'enregistrer la modification) :
+
+
+
+
+   4. Lors d'une demande de préparation pour enlèvement, noter dans la case "Référence enlèvement" (en bas de la page) le Numéro de dossier Iris ainsi que le Case number Promethean (Pour le moment ce champ est grisé donc impossible à mettre ces infos) :
+
+
+
+Intervention Site : 
+
+Comment se connecter au portail Prométhéan ?
+
+
+Etape 1: Connexion au portail
+
+
+Dans le mail, lors d'une demande d'intervention sur site il faudra se connecter à l'outil. Le lien est présent dans le mail de la demande et chaque lien est en rapport avec l'intervention (Donc c'est un lien unique et chaque intervention dispose d'un lien différent).
+
+
+
+Lors du clic sur le lien présent dans le mail de demande, il faudra renseigner :
+
+L'adresse mail : alerosier@iris-it.fr
+Le mot de passe : Iris2026*
+
+
+Réception d'une demande Onsite Job request
+
+Etape 1: Réception de la demande
+
+
+Les demandes Promethean Onsite Job Request sont faites par mail dans la boîte SAV provenant de donotreply@prometheanworld.com intitulé "Promethean Onsite Job Request.............."
+
+Le mail contient un lien sur lequel il faut cliquer pour avoir le descriptif de la demande (Chaque lien est unique et en rapport avec la demande)
+
+Lors du clic sur le lien, cela nous mène vers le portail Promethean (voir TOKI - Connexion au portail)
+
+
+2 cas de prestations possibles : 
+1 - remplacement d’écran sur site -> voir étape 2
+
+2- remplacement de pièces sur un écran déjà sur site -> voir étape 3
+
+
+
+Etape 2: Demande de remplacement d'écran
+
+
+Le ticket FootPrints est créé suivant les informations présentes dans le lien reçu (Etape 1-Réception de la demande).
+
+Créer l’intervention sous Promethean (PROMETHEAN LIMITED HEADQUARTERS)
+
+Intitulé :  Mettre l'intitulé du mail
+
+Site d'intervention : Mettre l'adresse du "Main contact address" et ne pas oublier le nom de l'établissement
+
+Typologie : Prestation / Remplacement
+
+Numéro de Série : Noter le SN du matériel concerné
+
+Type d'intervention : Intervention SANS pièce
+
+Niveau de service: Date flexible  / prise de rendez-vous OUI
+
+Consignes particulières : Mettre la mention suivante: Lors de la prise de rendez-vous avec le contact sur site, merci de faire confirmer la livraison du matériel avant de planifier l’intervention. Si matériel non livré, ne pas prendre de rendez vous avec le contact.
+
+Nombre de tech et temps d'intervention : Se reporter au tableau ci-dessous:
+
+  
+** rechercher le modèle du matériel dans Google pour savoir si Active Panel ou ActiveBoard et la taille de l'ecran.
+
+Incident constructeur : Noter le Numéro job request
+
+Description : Copier la description présente dans le paragraphe "Comments" dans le fichier 
+Bien indiquer dans chaque ticket de remplacement d’écran la notion suivante : « l’ancien écran doit être remis dans le carton du nouvel écran, le carton doit être fixé sur la palette avec l’aide des attaches et la palette doit être placée au niveau du rez de chaussée. Prendre une photo pour preuve »
+mettre le lien présent dans le mail reçu pour accéder au formulaire prométhéan.
+
+Indication intervention : Remplacer *matériel* et faire test de fonctionnement
+
+Passer l'intervention en 59-Intervention SANS pièce (Sauf demande exceptionnelle et demandée par Promethean dans le mail)
+
+Ranger le mail dans le dossier "Promethean"
+
+
+Etape 3: Demande remplacement de pièce
+
+Si demande de remplacement de pièces , voici le process à suivre:
+
+Intervention sans pièces UNIQUEMENT
+
+
+CDS crée le ticket en s'appuyant sur les informations renseignées dans JOB MANAGER (plateforme client).
+
+Prise de rendez-vous obligatoire afin de confirmer avec le client la bonne réception de la pièce et de planifier l'intervention.
+
+ 
+
+Exemple de création de ticket pour ce type de demande :
+
+ 
+
+PROBLÈME :
+
+L'écran (modèle + numéro de série) présente un dysfonctionnement sur site. (renseigner l'ensemble des informations disponibles dans JOB MANAGER afin de faciliter la prise en charge de l'intervention.)
+
+ 
+
+SOLUTION :
+
+Procéder au remplacement de la pièce indiquée en respectant les procédures d'installation disponibles via le lien/token fourni.
+
+ 
+
+La pièce de remplacement aura déjà été livrée sur site avant votre intervention.
+
+ 
+
+Merci de laisser la ou les pièces remplacées sur site après l'intervention.
+
+ 
+
+Support technique niveau 3 (en cas de difficulté technique) :
+
+Damien C. – +33 (0)6 33 35 09 69
+
+ 
+
+Contact client :
+
+Maxime C. – +33 6 12 46 22 82
+
+ 
+
+En cas de non-résolution du problème, il est impératif de contacter le support IRIS au 09 88 66 03 32 avant de quitter le site.
+

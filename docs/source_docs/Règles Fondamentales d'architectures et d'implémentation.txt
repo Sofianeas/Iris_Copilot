@@ -1,0 +1,782 @@
+Un contrat ne doit jamais servir plusieurs responsabilités.
+
+5. Immutabilité
+
+Les contrats sont considérés comme immuables.
+
+Ils représentent un instantané de l'état des données au moment où ils sont échangés.
+
+Les implémentations privilégieront :
+
+@dataclass(frozen=True) lorsque cela est compatible avec le modèle ;
+ou, si la mutabilité est nécessaire, une justification explicite devra être apportée lors de la revue architecturale.
+6. Compatibilité ascendante
+
+Une fois publié, un contrat est considéré comme stable.
+
+Les évolutions autorisées sont uniquement :
+
+ajout de champs optionnels ;
+ajout de nouveaux types de contrats.
+
+Les évolutions interdites :
+
+suppression d'un champ public ;
+renommage d'un champ public ;
+modification du sens d'un champ existant ;
+changement du type d'un champ de manière incompatible.
+
+En cas de rupture nécessaire, un nouveau contrat est créé (V2) et une stratégie de migration est définie.
+
+7. Cycle de vie d'un contrat
+
+Chaque contrat suit le cycle suivant :
+
+Conception architecturale.
+Validation.
+Implémentation.
+Utilisation.
+Évolution additive.
+Dépréciation (si nécessaire).
+Retrait après migration complète.
+
+Aucun contrat ne peut être retiré sans période de transition.
+
+8. Propriété des contrats
+
+Les contrats appartiennent au Framework, jamais aux composants qui les utilisent.
+
+Par conséquent :
+
+un Agent ne modifie pas AgentRequest ;
+un Service ne modifie pas AgentResult ;
+une Rule ne modifie pas RuleRecommendation.
+
+Toute évolution passe obligatoirement par une décision architecturale.
+
+9. Règles de dépendance
+
+Un contrat :
+
+peut référencer un Model ;
+peut référencer un autre contrat validé ;
+ne référence jamais un Service ;
+ne référence jamais un Repository ;
+ne référence jamais un Provider ;
+ne référence jamais une Page UI.
+
+Ainsi, les contrats restent indépendants de l'implémentation.
+
+10. Granularité
+
+Un contrat ne transporte que les données nécessaires.
+
+Il ne doit être :
+
+ni trop pauvre (obligeant des appels complémentaires) ;
+ni trop riche (transportant des données inutilisées).
+
+Chaque champ doit répondre à une nécessité fonctionnelle clairement identifiée.
+
+11. Traçabilité
+
+Lorsqu'un contrat évolue, les éléments suivants doivent être documentés :
+
+motivation ;
+impacts ;
+composants concernés ;
+compatibilité avec les versions précédentes ;
+stratégie de migration.
+
+Aucune évolution silencieuse n'est autorisée.
+
+12. Validation architecturale
+
+Tout nouveau contrat doit répondre aux questions suivantes :
+
+Quelle couche le produit ?
+Quelle couche le consomme ?
+Sa responsabilité est-elle unique ?
+Transporte-t-il uniquement des données ?
+Peut-il évoluer de manière additive ?
+Est-il indépendant des implémentations ?
+Respecte-t-il les règles de compatibilité ?
+
+Un contrat ne peut être implémenté qu'après validation de ces critères.
+
+13. Cas d'application
+
+Les principes définis dans ce document s'appliquent à tous les contrats actuels et futurs du Framework :
+
+Requests ;
+Results ;
+Recommendations ;
+Events (si introduits) ;
+Messages internes ;
+Workflows ;
+Interfaces entre Services ;
+Extensions futures.
+
+Ainsi, le Framework dispose d'une règle unique de gouvernance pour tous ses échanges de données.
+
+14. Conséquences pratiques
+
+Avant de créer un nouveau contrat, les développeurs devront démontrer :
+
+pourquoi un nouveau contrat est nécessaire ;
+pourquoi un contrat existant ne peut pas être réutilisé ;
+que la responsabilité est unique ;
+que l'évolution future restera compatible.
+
+Cette démarche évite la prolifération de contrats redondants et garantit une architecture cohérente.
+
+Validation
+
+Avec SD-001, SD-002 et SD-003, nous avons désormais figé les trois fondations de gouvernance du Framework :
+
+SD-001 : les principes fondamentaux (la philosophie).
+SD-002 : l'organisation des couches (la structure).
+SD-003 : les contrats inter-couches (le langage commun).
+
+Ces trois documents forment le socle architectural sur lequel pourront s'appuyer toutes les évolutions futures.
+
+Fichiers créés : aucun.
+Fichiers modifiés : aucun.
+
+Recommandation pour la suite
+
+Je proposerais que SD-004 ne traite pas encore des conventions de nommage, mais des règles de dépendances et d'injection de dépendances (Dependency Management). C'est le prolongement naturel de SD-002 et SD-003, et cela permettra de figer précisément comment les composants sont instanciés, injectés et assemblés, évitant l'apparition de couplages cachés ou de dépendances circulaires lorsque les futurs workflows (Documentation, Mémoire, Recherche, Historique) seront implémentés. C'est un sujet plus structurant pour la pérennité du Framework que les conventions de nommage, qui pourront venir juste après avec SD-005.
+
+Je valide cette progression. WF-003 est l'étape qui transforme les Workflows d'un simple contrat (WorkflowRequest / WorkflowResult) en un cadre d'exécution standardisé. C'est l'équivalent, pour les Workflows, de ce que nous avons fait avec MailAnalysisService : un pipeline unique, observable et certifiable.
+
+WF-003 — Cycle de vie des Workflows
+1. Objectif
+
+Définir le cycle de vie officiel de tous les Workflows du Framework.
+
+Tous les Workflows, quels que soient leur objectif métier ou leur complexité, devront suivre les mêmes phases d'exécution. Cette standardisation garantit un comportement homogène, facilite les tests, l'observabilité, la certification et l'évolution du Framework.
+
+2. Principes fondamentaux
+Principe 1 — Pipeline déterministe
+
+Un Workflow exécute toujours ses étapes dans un ordre explicite et reproductible.
+
+Aucune étape implicite ou dépendante de l'implémentation ne doit modifier ce cycle de vie.
+
+Principe 2 — Orchestration uniquement
+
+Le Workflow orchestre les composants du Framework, mais ne remplace jamais leur responsabilité.
+
+Chaque étape délègue la logique métier aux Services, Agents, Rules, Repositories ou Providers concernés.
+
+Principe 3 — Résultat systématique
+
+Quelle que soit l'issue de l'exécution, le Workflow produit un WorkflowResult.
+
+Les erreurs métier sont encapsulées dans ce résultat et ne remontent pas directement jusqu'à l'interface utilisateur.
+
+3. Cycle de vie officiel
+
+Tous les Workflows suivent le pipeline suivant :
+
+WorkflowRequest
+        │
+        ▼
+1. Validation des entrées
+        │
+        ▼
+2. Initialisation du contexte
+        │
+        ▼
+3. Orchestration des Services
+        │
+        ▼
+4. Exécution des Agents
+        │
+        ▼
+5. Application des Rules
+        │
+        ▼
+6. Accès aux Repositories
+        │
+        ▼
+7. Appels aux Providers
+        │
+        ▼
+8. Agrégation des résultats
+        │
+        ▼
+9. Observabilité & journalisation
+        │
+        ▼
+10. Construction du WorkflowResult
+
+Toutes les étapes ne sont pas obligatoires pour tous les Workflows, mais leur ordre relatif est figé.
+
+4. Description des phases
+Phase 1 — Validation
+
+Objectif :
+
+vérifier la cohérence du WorkflowRequest ;
+contrôler les prérequis ;
+refuser les entrées invalides.
+
+Aucun traitement métier n'est effectué à cette étape.
+
+Phase 2 — Initialisation
+
+Préparer le contexte d'exécution :
+
+ressources nécessaires ;
+paramètres d'exécution ;
+contexte partagé.
+
+Cette phase ne contient aucune logique métier.
+
+Phase 3 — Orchestration
+
+Le Workflow coordonne les Services nécessaires à son objectif.
+
+Il décide de l'ordre des appels, mais n'implémente pas leur logique.
+
+Phase 4 — Exécution des Agents
+
+Lorsque le Workflow nécessite un enrichissement métier, il invoque les Agents via leur contrat (BaseAgent.analyze()).
+
+Les Agents restent indépendants du Workflow.
+
+Phase 5 — Application des Rules
+
+Les recommandations métier sont produites par les Rules (BaseRule.evaluate()).
+
+Le Workflow ne contient aucune règle métier.
+
+Phase 6 — Persistance
+
+Les interactions avec les données passent exclusivement par les Repositories.
+
+Aucun accès direct à une base de données ou à un stockage n'est autorisé.
+
+Phase 7 — Fournisseurs externes
+
+Les accès aux services externes (IA, OCR, moteurs de recherche, APIs, etc.) passent uniquement par les Providers.
+
+Le Workflow ignore les implémentations techniques.
+
+Phase 8 — Agrégation
+
+Le Workflow consolide les résultats obtenus.
+
+Il prépare les données qui constitueront le WorkflowResult.
+
+Phase 9 — Observabilité
+
+Le Workflow produit les événements nécessaires :
+
+début d'exécution ;
+fin d'exécution ;
+durée ;
+composants sollicités ;
+avertissements ;
+erreurs ;
+métriques.
+
+Cette phase s'appuie sur le Framework d'Observabilité (P3-427).
+
+Phase 10 — Résultat
+
+Le Workflow construit un WorkflowResult unique.
+
+Aucune autre valeur ne doit être retournée.
+
+5. Gestion des erreurs
+
+Le Workflow applique les règles suivantes :
+
+une erreur locale ne doit pas interrompre inutilement les traitements indépendants ;
+chaque erreur est journalisée ;
+les erreurs récupérables sont encapsulées dans le résultat ;
+seules les erreurs critiques d'infrastructure peuvent interrompre immédiatement l'exécution.
+6. Transactions
+
+Lorsqu'un Workflow modifie plusieurs ressources persistantes, il doit définir explicitement sa stratégie :
+
+transaction unique ;
+compensation ;
+reprise après erreur.
+
+Cette stratégie relève du Workflow et non des composants individuels.
+
+7. Observabilité
+
+Chaque Workflow devra fournir au minimum :
+
+identifiant d'exécution ;
+horodatage de début ;
+horodatage de fin ;
+durée ;
+statut (succès, avertissement, échec) ;
+composants exécutés ;
+erreurs éventuelles.
+
+Ces informations devront être compatibles avec le Framework d'Observabilité.
+
+8. Certification
+
+Un Workflow est certifiable si :
+
+il respecte ce cycle de vie ;
+il utilise exclusivement les contrats officiels ;
+il délègue correctement les responsabilités ;
+il est observable ;
+il est testable ;
+il ne contourne aucune couche architecturale.
+9. Points d'extension
+
+Le cycle de vie prévoit des points d'extension officiels :
+
+validation personnalisée ;
+pré-traitement ;
+post-traitement ;
+enrichissements supplémentaires ;
+métriques spécifiques.
+
+Ces extensions ne doivent jamais modifier le pipeline fondamental.
+
+10. Gouvernance
+
+Le cycle de vie constitue une norme architecturale.
+
+Toute évolution devra :
+
+préserver la compatibilité ascendante ;
+rester additive ;
+être motivée par un besoin métier concret ;
+être validée par une revue architecturale avant implémentation.
+Validation de WF-003
+
+Ce document établit un cycle d'exécution unique pour tous les Workflows du Framework. Il garantit que les futurs Workflows (Documentation, Historique, Mémoire, Recherche et ceux à venir) partageront un comportement homogène, observable et certifiable, indépendamment de leur logique métier.
+
+Il s'inscrit dans la continuité des contrats déjà définis pour les Services, Agents, Rules, Repositories et Providers, et complète la gouvernance de la Phase 3 sans introduire de dépendances supplémentaires.
+
+Modifications de fichiers :
+
+Aucun fichier créé.
+Aucun fichier modifié.
+État d'avancement
+
+Les fondations des Workflows sont maintenant largement établies :
+
+✅ WF-001 — Vision globale
+✅ WF-002 — Contrats des Workflows
+✅ WF-003 — Cycle de vie des Workflows
+
+La prochaine étape naturelle est WF-004 — Catalogue des Workflows, où nous définirons l'architecture de chacun des quatre premiers Workflows métier (Documentation, Historique, Mémoire et Recherche) : leurs objectifs, leurs responsabilités, leurs interactions avec les autres couches et leurs contrats spécifiques, sans implémenter de logique métier. C'est à partir de cette étape que l'architecture commencera à se confronter à des cas d'usage concrets, conformément au principe de gouvernance que nous avons adopté.
+
+Oui prochaine étape naturelle est WF-004 — Catalogue des Workflows, où nous définirons l'architecture de chacun des quatre premiers Workflows métier (Documentation, Historique, Mémoire et Recherche) : leurs objectifs, leurs responsabilités, leurs interactions avec les autres couches et leurs contrats spécifiques, sans implémenter de logique métier. C'est à partir de cette étape que l'architecture commencera à se confronter à des cas d'usage concrets, conformément au principe de gouvernance que nous avons adopté.
+
+Parfait. Nous arrivons maintenant au premier document où l'architecture rencontre les véritables besoins métier. Jusqu'à présent, nous avons conçu des composants génériques (Services, Agents, Rules, Repositories, Providers, Workflows). À partir de WF-004, nous allons définir ce que le Framework devra réellement accomplir, sans écrire une seule ligne de logique métier.
+
+Je propose de traiter chaque Workflow comme un mini-projet d'architecture, avec exactement la même structure afin de conserver une gouvernance homogène.
+
+WF-004 — Catalogue des Workflows
+Objectif
+
+Définir les Workflows métier officiels du Framework.
+
+Chaque Workflow fera l'objet d'une fiche d'architecture indépendante décrivant :
+
+son objectif ;
+son périmètre ;
+ses responsabilités ;
+ses dépendances ;
+ses contrats spécifiques ;
+son pipeline d'exécution ;
+ses critères de certification.
+
+Aucune implémentation métier n'est réalisée à cette étape.
+
+Les quatre Workflows fondateurs
+
+Je recommande l'ordre suivant, qui respecte les dépendances fonctionnelles du projet.
+
+WF-004.1 — Documentation Workflow
+Objectif
+
+Constituer la mémoire documentaire du Framework.
+
+Ce Workflow centralise, indexe, met à jour et restitue les connaissances métier (procédures, documentations clients, FAQ, guides techniques, ADR, etc.).
+
+Il représente la source de vérité documentaire utilisée par les autres Workflows.
+
+Responsabilités
+intégrer de nouveaux documents ;
+mettre à jour la documentation existante ;
+indexer les contenus ;
+gérer les métadonnées documentaires ;
+fournir un accès structuré aux connaissances.
+Dépendances
+DocumentationRepository
+VectorStoreProvider
+OCRProvider (si nécessaire)
+Services documentaires
+Ne fait jamais
+d'analyse de tickets ;
+de raisonnement métier ;
+de prise de décision.
+WF-004.2 — Historique Workflow
+Objectif
+
+Exploiter les tickets historiques.
+
+Ce Workflow permet d'interroger l'historique afin d'obtenir des statistiques, des précédents ou des informations utiles à la résolution d'un nouveau cas.
+
+Responsabilités
+rechercher des tickets historiques ;
+agréger les résultats ;
+produire des statistiques ;
+identifier des tendances.
+Dépendances
+TicketRepository
+HistoryRepository
+Services statistiques
+Ne fait jamais
+d'inférence IA ;
+de génération documentaire.
+WF-004.3 — Mémoire Workflow
+Objectif
+
+Capitaliser l'expérience acquise.
+
+Contrairement à l'Historique, qui restitue des faits, la Mémoire vise à retrouver des situations similaires afin d'assister la résolution d'un nouveau ticket.
+
+C'est le Workflow qui exploitera principalement la recherche vectorielle.
+
+Responsabilités
+rechercher des cas similaires ;
+classer les résultats par pertinence ;
+fournir des recommandations de résolution ;
+enrichir progressivement la mémoire du système.
+Dépendances
+MemoryRepository
+VectorStoreProvider
+EmbeddingProvider (si introduit ultérieurement)
+Ne fait jamais
+modifier directement un Ticket ;
+décider automatiquement d'une résolution.
+WF-004.4 — Recherche Workflow
+Objectif
+
+Fournir un moteur de recherche transversal.
+
+Ce Workflow constitue un point d'accès unifié à toutes les sources d'information du Framework.
+
+Responsabilités
+rechercher dans la documentation ;
+rechercher dans les tickets ;
+rechercher dans la mémoire ;
+fusionner les résultats ;
+classer les réponses.
+Dépendances
+DocumentationRepository
+MemoryRepository
+TicketRepository
+Search Providers
+Ne fait jamais
+modifier les données ;
+appliquer des Rules.
+Relations entre les Workflows
+                    Recherche
+                  /     |      \
+                 /      |       \
+        Documentation  Mémoire  Historique
+Documentation produit et maintient la connaissance.
+Historique exploite les données passées.
+Mémoire exploite l'expérience acquise.
+Recherche fédère les trois précédents.
+
+Cette organisation évite les dépendances circulaires : chaque Workflow a une responsabilité propre, et Recherche joue le rôle de fédérateur sans devenir un composant métier omniscient.
+
+Gouvernance commune
+
+Les quatre Workflows respecteront les mêmes principes :
+
+héritent de BaseWorkflow ;
+utilisent WorkflowRequest / WorkflowResult ;
+sont enregistrés via le Registry Pattern ;
+sont observables ;
+sont certifiables ;
+respectent les Standards de Développement (P3-450) ;
+ne contiennent jamais de logique UI.
+Vision d'évolution
+
+Cette architecture permet d'ajouter de nouveaux Workflows sans remettre en cause les existants, par exemple :
+
+Audit Workflow ;
+Reporting Workflow ;
+Export Workflow ;
+Supervision Workflow ;
+Formation Workflow.
+
+Chaque nouveau Workflow suivra les mêmes contrats et le même cycle de vie.
+
+Décision architecturale importante
+
+Je recommande de formaliser une règle supplémentaire qui sera très utile pour la suite :
+
+Un Workflow ne doit jamais appeler directement un autre Workflow.
+
+S'il existe un besoin de coopération, celle-ci doit être réalisée par un Service partagé, un Repository, un Provider ou un composant d'orchestration supérieur. Cette règle préserve l'indépendance des Workflows, évite les dépendances cycliques et facilite leur certification et leurs tests.
+
+Validation de WF-004
+
+Ce document constitue le catalogue officiel des premiers Workflows métier du Framework. Il définit leur rôle, leurs responsabilités et leurs interactions sans introduire de logique métier ni d'implémentation technique. Il marque la transition entre une architecture purement générique et une architecture guidée par des cas d'usage concrets, conformément aux principes de gouvernance établis durant la Phase 3.
+
+Modifications de fichiers :
+
+Aucun fichier créé.
+Aucun fichier modifié.
+État de la roadmap
+
+Nous avons maintenant défini :
+
+✅ WF-001 — Vision globale
+✅ WF-002 — Contrats
+✅ WF-003 — Cycle de vie
+✅ WF-004 — Catalogue des Workflows
+
+La prochaine étape naturelle est WF-005 — Orchestration et coordination des Workflows, où nous définirons comment les Workflows sont sélectionnés, instanciés, enregistrés via le Registry Pattern, coordonnés par les Services et intégrés au Framework sans créer de couplage entre eux. Cette étape complétera définitivement l'architecture des Workflows avant toute implémentation.
+
+prochaine étape naturelle est WF-005 — Orchestration et coordination des Workflows, où nous définirons comment les Workflows sont sélectionnés, instanciés, enregistrés via le Registry Pattern, coordonnés par les Services et intégrés au Framework sans créer de couplage entre eux. Cette étape complétera définitivement l'architecture des Workflows avant toute implémentation.
+
+Je valide cette orientation. WF-005 est le dernier grand document d'architecture avant de commencer les premiers Workflows concrets. Il définit la manière dont les Workflows vivent dans le Framework, sans connaître leurs implémentations respectives.
+
+WF-005 — Orchestration et coordination des Workflows
+1. Objectif
+
+Définir l'architecture officielle permettant :
+
+de découvrir les Workflows ;
+de les enregistrer ;
+de les sélectionner ;
+de les instancier ;
+de les exécuter ;
+de superviser leur cycle de vie.
+
+Cette orchestration doit rester indépendante de toute logique métier et garantir un faible couplage entre les composants.
+
+2. Principes fondamentaux
+Principe 1 — Les Workflows sont passifs
+
+Un Workflow ne s'exécute jamais de lui-même.
+
+Il est toujours invoqué par un composant orchestrateur.
+
+Principe 2 — Les Services orchestrent
+
+Les Services demeurent les orchestrateurs métier du Framework.
+
+Ils :
+
+construisent les WorkflowRequest ;
+sélectionnent le Workflow approprié ;
+déclenchent son exécution ;
+exploitent le WorkflowResult.
+
+Les Workflows ne pilotent jamais les Services.
+
+Principe 3 — Découverte dynamique
+
+Aucun Service ne doit contenir de :
+
+if workflow == ...
+elif workflow == ...
+
+ou
+
+import documentation_workflow
+
+La découverte passe exclusivement par le Registry Pattern.
+
+3. Architecture générale
+                WorkflowService
+                      │
+                      ▼
+             WorkflowRegistry
+                      │
+        ┌─────────────┼─────────────┐
+        ▼             ▼             ▼
+Documentation   Historique     Mémoire
+Workflow        Workflow        Workflow
+        \             │             /
+         \            │            /
+              Recherche Workflow
+
+Le Registry est l'unique point de connaissance des Workflows disponibles.
+
+4. Sélection d'un Workflow
+
+La sélection repose sur un identifiant fonctionnel stable.
+
+Exemples :
+
+documentation
+historique
+memoire
+recherche
+
+Ces identifiants constituent le contrat public du Registry.
+
+Ils ne doivent pas dépendre du nom des classes ou des fichiers.
+
+5. Responsabilités
+WorkflowRegistry
+
+Responsable de :
+
+enregistrer les Workflows ;
+vérifier leur unicité ;
+fournir une instance du Workflow demandé ;
+exposer la liste des Workflows disponibles.
+
+Il ne contient aucune logique métier.
+
+WorkflowService
+
+Responsable de :
+
+construire le WorkflowRequest ;
+sélectionner le Workflow ;
+appeler execute() ;
+traiter le WorkflowResult.
+
+Il ne connaît pas les implémentations concrètes.
+
+BaseWorkflow
+
+Responsable uniquement de :
+
+exécuter un Workflow selon son contrat public.
+
+Il ignore totalement le Registry.
+
+6. Cycle d'exécution
+
+Le cycle standard est le suivant :
+
+WorkflowService
+        │
+        ▼
+WorkflowRegistry
+        │
+        ▼
+BaseWorkflow.execute(request)
+        │
+        ▼
+WorkflowResult
+        │
+        ▼
+WorkflowService
+
+Le Registry disparaît une fois le Workflow obtenu.
+
+Il ne participe jamais à l'exécution.
+
+7. Gestion des dépendances
+
+Les dépendances sont injectées au moment de l'instanciation.
+
+Le Workflow ne crée jamais lui-même :
+
+un Repository ;
+un Provider ;
+un Agent ;
+un Service.
+
+Cela garantit :
+
+l'inversion des dépendances ;
+la testabilité ;
+le remplacement des implémentations.
+8. Gestion des erreurs
+
+Si :
+
+le Workflow n'existe pas ;
+le Registry est incohérent ;
+une dépendance manque ;
+
+l'erreur est détectée avant toute exécution.
+
+Le Workflow n'est jamais appelé dans un état invalide.
+
+9. Observabilité
+
+Le Registry produit les événements suivants :
+
+enregistrement d'un Workflow ;
+tentative de résolution ;
+Workflow introuvable ;
+exécution déclenchée.
+
+L'exécution détaillée reste de la responsabilité du Workflow lui-même.
+
+10. Certification
+
+Un Workflow est certifiable uniquement si :
+
+il est enregistré dans le Registry ;
+il hérite de BaseWorkflow ;
+il respecte WorkflowRequest ;
+il retourne un WorkflowResult ;
+il ne dépend pas directement d'un autre Workflow ;
+il respecte le cycle de vie WF-003.
+11. Évolutivité
+
+Cette architecture permet d'ajouter un nouveau Workflow sans modifier le code existant.
+
+Le processus est toujours identique :
+
+implémenter BaseWorkflow ;
+déclarer un identifiant unique ;
+enregistrer le Workflow dans le Registry ;
+le rendre disponible aux Services.
+
+Aucune modification des autres Workflows n'est nécessaire.
+
+12. Gouvernance
+
+Les règles suivantes deviennent des normes du Framework :
+
+Un Workflow ne connaît jamais un autre Workflow.
+Les Services orchestrent les Workflows.
+Le Registry découvre les Workflows.
+Les Workflows exécutent uniquement leur responsabilité métier.
+Les dépendances sont injectées, jamais construites localement.
+Toute évolution du mécanisme d'orchestration doit préserver la compatibilité ascendante et passer par une revue architecturale.
+Décision architecturale complémentaire
+
+Je recommande de prévoir, dès maintenant, un WorkflowContext (ou équivalent) comme point d'extension futur. Il ne serait pas implémenté immédiatement, mais réservé pour des besoins transverses (identifiant d'exécution, utilisateur, mode d'exécution, métriques, annulation, etc.).
+
+Cette décision est cohérente avec votre principe de gouvernance : ne pas anticiper l'implémentation, mais réserver un point d'extension stable lorsqu'il est très probable qu'il sera nécessaire. Le contrat WorkflowRequest reste inchangé ; WorkflowContext serait un mécanisme d'infrastructure distinct si un cas d'usage concret apparaît.
+
+Validation de WF-005
+
+Ce document complète l'architecture des Workflows en définissant leur orchestration, leur découverte et leur coordination au sein du Framework. Il garantit une architecture faiblement couplée, extensible et conforme aux principes établis durant toute la Phase 3 (Registry Pattern, inversion des dépendances, responsabilité unique, observabilité et certification).
+
+Modifications de fichiers :
+
+Aucun fichier créé.
+Aucun fichier modifié.
+État de la roadmap
+
+Les fondations des Workflows sont désormais complètes :
+
+✅ WF-001 — Vision globale
+✅ WF-002 — Contrats
+✅ WF-003 — Cycle de vie
+✅ WF-004 — Catalogue
+✅ WF-005 — Orchestration et coordination
+
+À ce stade, l'architecture de la Phase 3 est pratiquement figée. La prochaine étape naturelle n'est plus de concevoir de nouvelles fondations, mais de préparer la Phase 4, consacrée à l'implémentation progressive des Workflows métier (Documentation, Historique, Mémoire et Recherche) sur les bases architecturales désormais stabilisées. Avant cela, je recommanderais une AF-009 — Revue d'architecture globale, afin de vérifier la cohérence de l'ensemble des décisions prises depuis le début de la Phase 3 et de geler officiellement cette architecture avant toute implémentation d'envergure. Cette revue servirait de référence durable pour les développements futurs.

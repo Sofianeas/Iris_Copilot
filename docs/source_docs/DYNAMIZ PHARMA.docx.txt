@@ -1,0 +1,67 @@
+DYNAMIZ PHARMA
+
+*Client : DYNAMIZ 
+
+*SITE D’INTERVENTION 
+     -Enseigne : Présent dans le fichier Excel en pièce jointe du mail au niveau de **Nom point de vente**
+     -Adresse : Présent dans le fichier Excel en pièce jointe du mail au niveau de **Adresse**
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le fichier Excel en pièce jointe du mail au niveau de **C****P**
+     -Ville : Présent dans le fichier Excel en pièce jointe du mail au niveau de **Ville** 
+     -Pays : Toujours **France**
+**     **-Code Site : Présent dans le fichier Excel en pièce jointe du mail au niveau de **Client à facturer **puis** ****c****o****de client **(Composé d’une série de chiffre. En général 7)
+
+*CONTACT
+ Présent dans le fichier Excel en pièce jointe du mail au niveau de **Contact sur site**
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*Contrat 
+Sélectionner le seul contrat
+
+*Typologie 
+     -Type : 3 choix
+          °INSTALLATION : Indiqué dans le fichier Excel **INSTALLATION** 
+          °MAINTENANCE SAV : Indiqué dans le fichier Excel **SAV**
+          °PREVISITE : Indiqué dans le fichier Excel **PREVISITE**
+     -Sous-type : Concerne uniquement INSTALLATION 
+On choisit soit **écran=****<**** 42 pouces** ou soit **écran ****>****= 75 pouces** ou soit **écran 55 pouces**
+          
+*DETAILS
+     -Type de ticket : **Incident = ****Maintenance SAV** & **Demande = ****Installation **ou **Prévisite** 
+     -Intitulé : Problème ou motif de la visite + Nom de l’enseigne + Ville
+Ex : Maintenance Player Pharmacie Principale PARIS
+Ex : PréVisite Pharmacie Principale PARIS 
+     -Problématique : On recopie la partie **Contexte** présente** **
+     -Origine : **Email**
+     -Consigne CDS : A prendre en compte surtout pour le nombre de tech lors d’intervention
+
+*MATERIEL 
+     -Besoin de matériel ? : A mettre sur **Oui**, uniquement si IRIS doit envoyer des pièces (Indiqué dans le fichier Excel au niveau de Besoin de matériel ou s’il faut des câbles RJ45) 
+     -Pièce(s) : A remplir uniquement si on a mis Oui dans Besoin de matériel ?
+Faire la recherche de la pièce et mettre la quantité si nécessaire
+
+*Livraison (A remplir si on envoie du matériel)
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Pudo**** **ou **Client **(Si noté dans le mail ou dans la pièce jointe) 
+
+*INTERVENTION SUR SITE : On laisse sur **Oui**
+
+*Planification : 
+     -Prise de RDV ? : On laisse sur **Non**
+     -Date limite : On choisit la date et l’heure s’il y a 1 date imposée dans le fichier Excel au niveau de Date et heure intervention souhaitée sinon on laisse ce qui est écrit 
+
+*Consignes et mission :
+     -Nombre de techniciens : Précisé dans le fichier Excel en pièce jointe du mail au niveau de **Nombre de technicien**. Sinon on s’appuie sur ce qui est écrit dans Consignes CDS pour le nombre de technicien en fonction de la taille de l’écran
+     -Durée : Précisé dans le fichier Excel en pièce jointe du mail au niveau de **Durée en heure**
+     -Consignes particulières de planification : On laisse ce qui est noté et on ajoute une information si besoin qui serait présente dans le mail et utile à la planification** **
+     -Travail attendu par le(s) tech. : On laisse ce qui est noté et on ajoute ce qui est dans le mail au niveau de **Actions à réaliser + Matériel expédié + Point d’attention**
+     -Technicien anglophone : **Non** 
+     -Autre outillage spécifique : Indiqué dans le mail ou dans la pièce jointe (Au niveau de **Hauteur de ****l’interventio****n…**)
+Si indiquer « un matériel pouvant confirmer si le câble réseau connecté au player » alors c’est un **Testeur de câbles** UTILS** A PREVOIR** mais ne pas mettre le matériel que l’on envoie
+     -Procédure : On choisit **Non**
+     -Validation de l’intervention : On laisse sur **Client**
+     -Téléphone/Contact pour la validation : On vérifie qu’il y a bien le numéro
+
+On n’oublie pas de mettre la ou les pièces jointes du mail dans le ticket PIVOT au niveau de **Documents**

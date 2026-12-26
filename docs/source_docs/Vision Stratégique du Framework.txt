@@ -1,0 +1,59 @@
+# Vision stratégique du Framework — Évolution vers un Agent Autonome Supervisé
+
+## Objectif à long terme
+
+Une fois la Phase 3 finalisée, les différents workflows stabilisés et les résultats fonctionnels validés en production, le Framework devra pouvoir évoluer progressivement vers un **système d'agents autonomes supervisés**, sans remise en cause de son architecture.
+
+Cette évolution ne constitue **pas** un objectif de la Phase 3. Elle représente la vision stratégique des prochaines phases du projet.
+
+## Principes directeurs
+
+Le Framework devra toujours être conçu de manière à permettre, lorsque cela sera pertinent :
+
+* l'orchestration automatique de plusieurs workflows métier ;
+* la planification de tâches complexes par un orchestrateur intelligent (Planner) ;
+* l'utilisation d'outils externes (Tool Calling) via des Providers dédiés ;
+* l'exploitation d'une mémoire métier (Memory) et d'un historique des traitements ;
+* la prise de décisions fondées sur les Agents, les Rules, les Repositories et les Providers ;
+* une évolution progressive vers des traitements multi-étapes et multi-agents.
+
+## Principe fondamental
+
+L'intelligence artificielle ne prendra jamais seule une décision ayant un impact métier.
+
+Le cycle officiel du Framework restera :
+
+```text
+Analyse
+      │
+      ▼
+Proposition
+      │
+      ▼
+Validation humaine
+      │
+      ▼
+Exécution
+```
+
+Le principe de **Human-in-the-Loop** constitue une règle permanente de gouvernance.
+
+## Conséquence architecturale
+
+Toutes les nouvelles briques du Framework devront être conçues de manière à pouvoir être intégrées ultérieurement dans un orchestrateur intelligent, sans nécessiter de refonte majeure de l'architecture existante.
+
+Les Services, Agents, Rules, Repositories et Providers devront donc rester :
+
+* faiblement couplés ;
+* fortement cohésifs ;
+* facilement orchestrables ;
+* indépendants de l'interface utilisateur ;
+* testables individuellement.
+
+## Vision cible
+
+À terme, le Framework ne sera plus uniquement un moteur d'analyse des mails.
+
+Il deviendra une **plateforme d'automatisation intelligente des processus métier**, capable d'orchestrer plusieurs workflows spécialisés tout en conservant systématiquement une validation humaine avant toute action sensible.
+
+Cette vision guidera les évolutions futures du projet, sans modifier les objectifs immédiats de la Phase 3.

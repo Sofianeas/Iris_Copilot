@@ -1,0 +1,279 @@
+Moi (ChatGPT)
+
+Mon rôle est de rester le garant de l'architecture.
+
+Je t'accompagne sur :
+
+audit avant chaque étape ;
+choix d'architecture ;
+cohérence globale du projet ;
+Design System ;
+revue de code ;
+validation des conventions ;
+planification de la roadmap ;
+décisions techniques importantes ;
+recommandations d'amélioration en fin de chaque étape.
+
+Autrement dit, je suis le Technical Lead / Architecte.
+
+Je ne cherche pas à produire du code le plus vite possible ; je cherche à ce que le projet reste propre et cohérent sur le long terme.
+
+👨‍💻 Claude
+
+Je verrais Claude davantage comme un Senior Developer.
+
+Son rôle serait :
+
+implémenter les étapes de la roadmap ;
+écrire les nouveaux composants ;
+réaliser les refactorings ;
+proposer des améliorations techniques ;
+détecter les incohérences éventuelles ;
+faire des recommandations pour les étapes suivantes.
+
+Je lui demanderais systématiquement de travailler selon notre cycle :
+
+Audit
+Analyse
+Plan
+Implémentation
+Validation
+Recommandations
+
+Et je conserverais la règle que nous avons ajoutée :
+
+À la fin de chaque étape, Claude doit proposer des recommandations d'amélioration ou des pistes de travail pour la suite, sans sortir du périmètre de la roadmap.
+
+👨‍💻 Toi
+
+Tu gardes le rôle le plus important.
+
+Tu es :
+
+Product Owner ;
+décideur final ;
+responsable de la roadmap ;
+validateur fonctionnel ;
+testeur ;
+garant des besoins métier.
+
+Concrètement :
+
+tu testes ;
+tu valides ;
+tu arbitres lorsqu'il existe plusieurs solutions ;
+tu décides si une recommandation est retenue ou non.
+
+Aucune modification importante n'est intégrée sans ta validation.
+
+Notre méthode de travail
+
+Pour chaque étape de la roadmap, nous appliquerons désormais toujours le même processus :
+
+Audit : comprendre l'état actuel.
+Analyse : identifier les écarts avec l'objectif.
+Plan d'action : définir précisément les modifications.
+Implémentation : réaliser une seule catégorie de changements.
+Validation : vérifier le comportement et la conformité.
+Recommandations : proposer des améliorations ou préparer l'étape suivante.
+
+Cette discipline devient notre méthode de développement.
+
+Où nous en sommes
+✅ Phase UI
+
+Le socle UI est maintenant considéré comme stable.
+
+Nous avons validé :
+
+✅ Theme
+✅ Typography
+✅ Layout
+✅ Cards
+✅ Badges
+✅ Alerts
+✅ Metrics
+✅ Tables
+✅ Timeline
+✅ Navigation
+✅ Sidebar
+✅ Forms
+✅ Icons
+✅ API publique app.ui
+✅ Living Style Guide (ui_showcase.py)
+
+Cette partie est désormais figée : elle ne sera modifiée que pour corriger un bug ou faire évoluer explicitement le Design System.
+
+La suite de la roadmap
+
+Je conserverais la structure que nous avions définie, en l'ajustant à l'état actuel du projet.
+
+✅ Phase 1 — Fondation UI (terminée)
+Theme
+Layout
+Typography
+Cards
+Badges
+Alerts
+Metrics
+Tables
+Timeline
+Navigation
+Sidebar
+Forms
+Icons
+API publique
+Living Style Guide
+🔜 Phase 2 — Dashboard / Shell de l'application
+
+C'est, selon moi, la prochaine priorité.
+
+Objectif :
+
+refonte de main.py ;
+structure générale de l'application ;
+navigation ;
+accueil ;
+organisation des pages ;
+expérience utilisateur.
+🔜 Phase 3 — Refonte progressive des pages métier
+
+Une fois le shell stabilisé, nous pourrons moderniser les pages une par une :
+
+analyse_mail.py
+documentation.py
+generation_ticket.py
+historique.py
+
+Toujours selon notre méthode : audit → analyse → plan → implémentation → validation → recommandations.
+
+Une recommandation supplémentaire
+
+Je proposerais d'ajouter une règle d'équipe qui résume notre philosophie de développement :
+
+Les composants du Design System sont désormais considérés comme stables. Toute nouvelle fonctionnalité devra d'abord rechercher si un composant existant répond au besoin. Si ce n'est pas le cas, un nouveau composant pourra être proposé, mais uniquement après audit, justification et validation.
+
+Cette règle évitera la duplication, préservera la cohérence du Design System et garantira que les futures évolutions restent alignées avec l'architecture que nous venons de construire. Je pense qu'elle constituera un excellent cadre de travail pour la suite du projet.
+
+
+
+################
+
+
+
+Je suis entièrement d'accord, et je pense même que c'est une meilleure organisation.
+
+En y réfléchissant, nous avons en réalité deux chantiers parallèles dans IRIS Copilot :
+
+Le socle de l'application (UI, architecture, pages, UX).
+L'intelligence de l'application (agents, IA, orchestration, workflows).
+
+Ce sont deux domaines différents, avec très peu de dépendances quotidiennes. Les séparer permettra d'avancer plus vite sans créer de conflits.
+
+Je proposerais donc une répartition plus claire.
+
+🏗️ Chantier A — Architecture & Application (ChatGPT + Toi)
+
+Responsable : ChatGPT
+
+C'est le chantier sur lequel nous continuons à travailler ensemble.
+
+Objectif
+
+Construire une application robuste, cohérente et maintenable.
+
+Phase 1 — Fondation UI ✅
+
+Terminée.
+
+Elle est désormais considérée comme stable.
+
+Phase 2 — Dashboard / Shell
+
+Nous travaillerons sur :
+
+main.py
+architecture générale
+navigation
+accueil
+structure des pages
+expérience utilisateur
+Phase 3 — Refonte progressive des pages
+
+Une par une :
+
+analyse_mail.py
+documentation.py
+generation_ticket.py
+historique.py
+
+Toujours selon notre méthode :
+
+Audit
+Analyse
+Plan
+Implémentation
+Validation
+Recommandations
+🤖 Chantier B — Intelligence / Agents (Claude + Toi)
+
+Responsable : Claude
+
+Je laisserais Claude se concentrer sur tout ce qui touche à l'intelligence de l'application.
+
+Par exemple :
+
+architecture des agents ;
+orchestration ;
+prompts système ;
+workflows IA ;
+mémoire ;
+RAG ;
+pipelines documentaires ;
+analyse des mails ;
+génération de tickets ;
+intégration des futurs agents spécialisés.
+
+Autrement dit, Claude devient le référent de toute la couche "IA".
+
+Ton rôle
+
+Tu restes le coordinateur du projet.
+
+Tu valides :
+
+les orientations fonctionnelles ;
+les choix techniques importants ;
+les intégrations entre les deux chantiers.
+
+C'est toi qui décides quand un travail est suffisamment mûr pour être intégré.
+
+Les règles communes
+
+Même si nous travaillons sur deux chantiers différents, je pense que nous devons partager les mêmes règles de qualité :
+
+Audit avant toute modification.
+Analyse de l'existant.
+Plan d'action validé.
+Une seule catégorie de changements à la fois.
+Validation systématique.
+Recommandations en fin d'étape.
+Une règle de coordination
+
+Je proposerais également une règle importante pour éviter que les deux chantiers se perturbent.
+
+Le chantier "Architecture & Application" ne modifie jamais la logique interne des agents IA. Le chantier "Agents IA" ne modifie jamais l'architecture de l'application ou le Design System. Les points d'intégration entre les deux sont définis par des interfaces publiques (services, APIs, modèles de données, etc.) et validés avant toute évolution.
+
+Concrètement :
+
+Si Claude a besoin d'une nouvelle interface côté application (par exemple un service ou un composant), il la propose.
+Si nous avons besoin d'une nouvelle capacité d'un agent, nous définissons ensemble l'interface attendue, puis Claude l'implémente.
+
+Ainsi, les deux chantiers peuvent avancer en parallèle, avec très peu de conflits et des intégrations plus simples.
+
+Je résumerais donc notre fonctionnement ainsi
+Toi : Product Owner, décideur et intégrateur.
+ChatGPT : Architecte logiciel et responsable du socle applicatif (UI, architecture, UX, qualité, maintenabilité).
+Claude : Architecte IA et responsable de la couche intelligente (agents, workflows, orchestration, RAG, prompts et capacités des assistants).
+
+Je trouve que cette répartition exploite les forces de chacun tout en gardant une architecture claire et une responsabilité bien définie pour chaque domaine.

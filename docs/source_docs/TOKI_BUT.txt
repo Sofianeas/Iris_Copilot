@@ -1,0 +1,287 @@
+Etape 1: Infos contrat
+
+Voici quelques infos en fonction du service :
+
+SAV :
+Gestion des demandes : 6j/7 de 9h00 à 19h00
+Pas de Contre appel
+Commander uniquement la pièce en fonction de ce qui est demandée dans la demande initiale par mail
+Logistique :
+Cut Off : 17h00
+Labo :
+Tags des numéros de série dans le Bios en cas d'échange de carte mère sur HP RP9
+Planification :
+J+1 du Lundi au Samedi de 8h00 à 19h00 : Beaucoup de magasins sont fermés le Lundi, fermés avant 10h00 et fermés pendant l'heure du repas
+Fichier existant avec les horaires de chaque magasin qui est à prendre en compte pour les planifications
+Toute intervention déclenchée le Samedi sera réalisée le Mardi
+Technicien terrain :
+Intervention en J+1 & 6j/7 : Il existe une astreinte sur 5 dimanches à l'année
+Validation d'intervention technicien auprès de la DSI BUT au 01.64.64.26.01
+Clôture en temps réel depuis le site client : Relevé des Numéros de série mis en place et récupérés
+En cas de doute ou de problématique technique : Contacter le Support BUT (ATTENTION : Il faudra que le technicien a bien toutes les procédures. Si ça n'est pas le cas, on se fera "déglinguer")
+Support Technique BUT :
+Ligne directe pour les techniciens : 06.86.95.49.40
+Support Technique IRIS :
+Service Desk en priorité au 09.88.660.332 sinon Sébastien Kiwi au 06.38.83.04.74
+Matériels maintenus :
+Caisse HP RP9 + Ecran Client SAGA + Epson TM-H6000 III / 6000 IV / 6000 V / TM-T88V
+Procédure de maintenance :
+Les procédures sont disponible sur le FTP
+Très forte pénalité en cas de non-respect des délais d'intervention et clôture
+
+
+
+
+
+Etape 1: Temps d'intervention
+
+Voici les différents temps d'intervention selon le matériel :
+
+MATERIEL
+TEMPS D'INTERVENTION (EN MINUTES)
+Afficheur Client
+30"
+Imprimante Ticket
+30"
+Caisse
+90"
+
+
+
+Référence afficheur client à commander
+
+Il existe 2 références d'afficheurs client :
+
+IBUTECR-ECRAN-8 / ECRAN 8" + logo SAGA BUT : A commander par défaut
+IBUTAFF-AFFICHE / AFFICHEUR WINCOR : A commander uniquement quand c'est précisé clairement dans la demande
+
+
+Imprimante ticket à commander
+
+Dans les demandes BUT, pour les Imprimantes Ticket, il existe différents modèles d'imprimantes à commander selon la demande :
+
+IBUTIMP-TMH6-3U / Epson TMH6000III-JAC MICR : Imprimante ticket à commander UNIQUEMENT quand le numéro de série du matériel commence par JAC
+IBUTIMP-TMH6-4U / tm-h6000 IV USB noir MICR : A commander lorsque c'est préciser dans la demande initiale
+IBUTIMP-TMH6000V / TM-H6000 V USB NOIR : A commander lorsque c'est préciser dans la demande initiale
+Les 3 modèles ci-dessus sont à envoyer avec CHI56314 / Chèque de test
+
+
+
+IBUTIMP-TM88V / Imprimante TM T88V : A commander lorsque c'est préciser dans la demande initiale
+
+
+ Passage en intégration
+La caisse est le seul matériel chez BUT qui doit passer systématiquement en intégration.
+
+
+Gestion d'une demande d'intervention
+
+
+Les demandes d'intervention sont reçues par mail
+
+Le ticket doit être créé sous un délai maximum de 1 heure après réception du mail : HORS DELAI INTERDIT
+
+Il n'y a pas de contre-appel à effectuer
+
+
+
+TPE sont hors périmètre
+
+
+
+
+Avec le taux de panne augmentant sur les caisses BUT RP9 et le stock qui diminue fortement, nous devons avoir beaucoup de précisions sur les pannes déclenchées par BUT.
+
+Arnaud va demander au support d’être précis dans leur demande, détailler les tests effectués et joindre des photos quand nécessaires.
+
+Si ces points ne sont pas présents dans la demande initiale, il faudra renvoyer la demande au support But en leur demandant des précisions.
+
+
+
+Le ticket PIVOT ne sera créé qu’une fois les éléments reçus !
+
+
+Création du ticket PIVOT
+
+
+
+Lors de la création d'un ticket PIVOT suite à la réception du mail, il y a certaines informations obligatoires à transcrire.
+
+Type de mail reçu :
+
+
+Création de l'incident dans PIVOT :
+
+Code site : B et valider par la touche Entrée afin que le client remonte dans le ticket PIVOT -->Ne pas oublier de vérifier l'adresse du Site d'intervention et ajouter le Contact sur site et le Téléphone du contact
+Type d'intervention: Contrat  // CT.BUTINT17.001.1 - CONTRAT MCO
+Niveau de Service : GTR 1J (6/7)  - se met automatiquement
+Type:  choisir le matériel concerné
+       * caisse BUT_Caisse HP RP9
+       * afficheur client BUT_Ecran client SAGA + cable
+       * imprimante BUT_Imprimante EPSON TMH 6000 
+Numéro de Série : D
+Modèle du matériel : C
+Intitulé : Maintenance "Matériel concerné" (C) "N° de la caisse" "Ville" "Code site" (B)-->Ex : Maintenance Caisse Caisse N°1 Chaumont 062
+N° incident client : A
+Problématique: copier/coller le problème décrit dans le mail reçu
+Origine : Mail
+Matériel: se remplit automatiquement suivant la typologie - bien vérifier la référence et quantité!
+Envoi de la pièce par : cocher IRIS
+Intégration : se met automatiquement à oui ou non suivant la typologie - bien vérifier!
+Nombre de techniciens : 1 mis automatiquement suivant la typologie
+Durée de l'intervention (en Minutes) : durée mise automatiquement suivant la typologie
+Travail attendu par le tech: déjà rempli automatiquement suivant la typologie mais renseigner en plus le numéro de la caisse impactée
+Token : Mettre le Token approprié à la panne
+Enregistrer le ticket en statut EN COURS
+
+
+Pièces utilisées
+
+Voici la liste des pièces dans le cadre de la maintenance :
+
+MATERIEL
+REFERENCE IRIS
+DESIGNATION IRIS
+INTEGRATION
+DUREE DE L'INTERVENTION
+Afficheur Client	IBUTECR-ECRAN-8	ECRAN 8" + logo SAGA BUT	
+30"
+
+IBUTAFF-AFFICHE
+AFFICHEUR WINCOR
+
+30"
+Imprimante Ticket
+IBUTIMP-TMH6-3U
+Epson TMH6000III-JAC MICR
+
+30"
+
+IBUTIMP-TMH6-4U
+tm-h6000 IV USB noir MICR
+
+30"
+
+IBUTIMP-TMH6000V
+TM-H6000 V USB NOIR
+
+30"
+
+CHI56314
+Chèque de test
+
+
+
+IBUTIMP-TM88V
+Imprimante TM T88V
+
+30"
+PC Caisse
+IBUTCAI-HP-RP9
+CAISSE HP RP9
+OUI
+90"
+
+IBUTCLA-CLAVIER
+Clavier CHERRY - BUT
+
+
+
+
+L'Afficheur Client par défaut est le IBUTECR-ECRAN-8 (ECRAN 8" + logo SAGA BUT).
+L'afficheur client IBUTAFF-AFFICHE (AFFICHEUR WINCOR) est à prendre uniquement lorsque ce modèle est demandé explicitement dans la demande
+L'Imprimante Ticket IBUTIMP-TMH6-3U (Epson TMH6000III-JAC MICR) est à commander uniquement lorsque le Numéro de Série de l'imprimante ticket sur site commence par JAC.
+Si aucun numéro de série est indiqué, il faudra commander le modèle demandé par BUT
+Le Chèque de test est à commander pour toutes les Imprimantes Ticket sauf pour l'Imprimante TM T88V (IBUTIMP-TM88V)
+
+
+Comment traiter une demande d'intervention onduleur ou switch?
+
+Gestion d'une demande d'intervention
+
+
+
+Les demandes d'intervention sont reçues par mail
+
+Il n'y a pas de contre-appel à effectuer
+
+
+
+Etape 2: Creation ticket PIVOT
+
+
+
+Lors de la création d'un ticket PIVOT suite à la réception du mail, il y a certaines informations obligatoires à transcrire.
+
+Type de mail reçu :
+
+
+
+
+Création de l'incident dans PIVOT :
+
+Code site : B et valider par la touche Entrée afin que le client remonte dans le ticket PIVOT -->Ne pas oublier de vérifier l'adresse du Site d'intervention et ajouter le Contact sur site et le Téléphone du contact
+Type d'intervention: Contrat  // CT.BUTINT17.001.1 - CONTRAT AU CALL SWITCH (ou ONDULEUR suivant le cas)
+Niveau de Service : date imposée
+Type:  choisir le matériel concerné
+       * switch
+       * onduleur 
+Numéro de Série : D
+Modèle du matériel : C
+Intitulé : Remplacement "Matériel concerné" (C) "N° de la caisse" "Ville" "Code site" (B)-->Ex : Remplacement onduleur Chaumont 062
+N° incident client : A
+Problématique: copier/coller le problème décrit dans le mail reçu
+Origine : Mail
+Matériel: se remplit automatiquement suivant la typologie - bien vérifier la référence et quantité!
+Envoi de la pièce par : cocher IRIS
+Intégration : se met automatiquement à oui suivant la typologie - bien vérifier!
+Date limite : mettre la date demandée par le client ainsi que la 1ere heure (D)
+Nombre de techniciens : 1 mis automatiquement suivant la typologie
+Durée de l'intervention (en Minutes) : durée mise automatiquement suivant la typologie
+Travail attendu par le tech: déjà rempli automatiquement suivant la typologie 
+Token : Mettre le Token approprié à la panne
+
+
+Etape 3: Pièces utilisées
+
+
+Voici la liste des pièces :
+
+MATERIEL
+REFERENCE IRIS
+DESIGNATION IRIS
+INTEGRATION
+DUREE DE L'INTERVENTION
+Onduleur	CBUTOND-BUNDLE
+BUNDLE ONDULEUR
+OUI
+60"
+l'onduleur est à envoyer en CLIENT AVEC
+LOG-RAMASSAGE
+ramassage
+
+
+
+mettre en commentaire :
+ramassage à J+1 après intervention
+
+
+
+
+
+
+
+switch
+CBUTSWI-ARUBA-BUNDLE	SWITCH ARUBA 6000 24G+GBIC	OUI
+60"
+ou
+IBUT-SWITCH-ARUBA 2530	SWITCH ARUBA 2530 POE+SWITCH 24 PORTS	OUI
+60"
+
+
+
+Token à mettre pour le terrain
+
+Pour les interventions But qui touchent le Switch, la Baie, le Serveur ou l'Onduleur ; il faudra mettre un seul et même TOKEN :
+
+Le dossier au complet switch-baie-serveur-onduleur au complet qui se situe dans l'arborescence suivante Drive-->But-->Procédures-->Maintenance

@@ -1,0 +1,110 @@
+BARRON MAC CANN
+
+Pour information, chez Barron Mac Cann quand il est dit un PED c’est un TPE en France.
+
+*Client : BARRON
+
+*SITE D’INTERVENTION 
+     -Enseigne : Présent dans le mail au niveau de **Store Name** (On ne prend que l’enseigne, on ne met pas la ville ni le code site)
+     -Adresse : Présent dans le mail au niveau de **Store ****Address** 
+     -Complément d’adresse : Si plusieurs lignes dans **Adresse d’intervention**
+     -Code postal : Présent dans le mail au niveau de **Store ****Address**** **(Si adresse en France, mettre le code postal sur 5 chiffres. Si 4 chiffres, ajouter un 0 devant)
+Ex : Si noté 6800 alors mettre 06800
+     -Ville : Présent dans le mail au niveau de **Store ****Address**
+     -Pays : Présent dans le mail au niveau de **Store ****Address**** **(FR = France, etc….)
+     -Code Site : Présent dans le mail au niveau de **Store ****Number**
+
+*CONTACT
+ Remplir les champs en fonction des informations dans le mail au niveau de **Site Phone No. **(Si numéro de téléphone en France sur 9 chiffres alors ajouter un 0 au début) & **Site Contact -**
+
+*Type d’intervention
+Sélectionner en fonction de la demande (En général **Contrat**)
+
+*CONTRAT
+Sélectionner le Contrat en fonction de la demande : 
+     -Pricing FR… : Pour tous les magasins sauf Smyths Toys ou Claire’s
+     -Smyths Toys…. : Pour les magasins Smyths Toys 
+     -CLAIRE’S… : Pour les magasins Claire’s
+
+*Typologie 
+Sélectionner le type puis le Sous type (A choisir en fonction de la demande)
+     -Pricing FR… : **MAINTENANCE****TPE**
+     -Smyths Toys…. : **ON DEMAND-IMAC****CAISSES ET PERIPHERIQUE** ou **INSTALLATION MAGASIN**
+     -CLAIRE’S… : **ON DEMAND-CLAIRES****DEMONTAGE** ou **INSTALLATION **ou **RELOCALISATION**
+Seulement pour le France, on choisit Maintenances ou Installation : Information présente dans le mail au niveau de **Type de demande**
+Pour les 4 autres Contrats, c’est toujours Installation (Seul choix possible)
+
+*Numéro de série : Noter le numéro de série si c’est un matériel qu’on remplace
+L’information est présente dans le mail au niveau de **Serial ****Number**
+
+*Référence matériel client : Noté dans le mail 
+
+*Type de ticket : Choisir en fonction du mail
+Incident = Panne & Demande = Installation ou Ajout de matériel ou Démontage ou Relocalisation
+
+*Numéro d’incident client : Mettre les 2 références séparées d’un tiret.
+Les 2 références sont présentes dans le mail au niveau de **Barron McCann Reference** & **Customer ****Ref**
+Ex : WOT0017951 – INC0529843
+
+***Note Importante *** : Remplacer PED par TPE
+
+*Problématique : Décrire uniquement le problème 
+Si intervention en France alors uniquement en Français
+Si intervention hors de France alors mettre en Français puis en anglais
+
+*Origine : Email
+
+*Besoin de matériel : A remplir en fonction de la demande
+Bien souvent l’information est notée dans le mail au niveau de **Required**** Parts** (A la fin du 1er paragraphe)
+
+*LIVRAISON (Si envoi de matériel de IRIS)
+     -Envoi de la pièce par : Mettre Iris
+     -Destination : PUDO
+
+*Travail attendu par le(s) tech. : Noter et traduire en Français la partie du mail **Required**** Actions**** **
+
+*Procédure ? : Oui
+
+*Lien de la procédure : On vérifie que la procédure est bien présente sinon on la met via le Token du Drive (Procédure Terrain)
+
+*DETAILS
+     -Type de ticket : **Incident = Panne** & **Demande = Installation d’un nouveau matériel**
+     -Intitulé : Noter si Maintenance (=Remplacement du matériel) ou Installation ou Démontage + Matériel en question**Objet**** du mail**
+     -Problématique : Présent dans le mail au niveau de **Intitulé**** de la demande**
+     -Origine : **Email**
+
+*MATERIEL
+Si France : 
+     -Besoin de matériel ? : A mettre sur **Oui**, si on doit envoyer des câbles 
+     -Pièce(s) : A remplir uniquement si on a mis Oui dans Besoin de matériel ?
+Faire la recherche de la pièce et mettre la quantité si nécessaire :
+Si câble réseau, on saisit dans Rechercher une pièce la référence suivante **CAB-RJ-CAT6** puis on sélectionne la longueur qui est notée dans le mail et si la couleur n’est pas indiquée, alors on choisit celle que l’on veut (De préférence Gris, Noir ou Blanc et que la Quantité n’est pas à 0)
+
+Si Belgique : On demande au **Responsable de Compte** si on doit envoyer le matériel ou pas
+
+Si hors de France : On n’envoie pas de matériel mais on ajoute le matériel nécessaire dans **Autre outillage spécifique**
+
+*Livraison (A remplir si on envoie du matériel)
+     -Envoi de la pièce par : On sélectionne **IRIS** 
+     -Destination : **Pudo** 
+
+*Intégration à faire : On laisse sur **Non**
+
+*Retour de pièces : Lire consigne CDS (oui/non retour des pièces)
+
+*INTERVENTION SUR SITE : On laisse sur **Oui**
+
+*Planification : 
+     -Prise de RDV ? : On laisse sur **Non**
+     -Date limite : On choisit la date et l’heure en fonction du mail (Noté dans le mail au niveau de **Date et heure / période d’intervention souhaitée ?**)
+
+*Consignes et mission :
+     -Nombre de techniciens : Précisé dans le mail si pas indiquer alors si écran à partir de  43’’ = 2 techniciens
+     -Durée : Indiquée dans le mail au niveau de **Durée d’****interveniton**
+     -Travail attendu par le(s) tech. : Recopier ce qui est indiqué dans le mail au niveau de **Description de l’intervention **+ **Téléphone**
+     -Technicien anglophone : **Non** si intervention en France / **Oui** si intervention hors de la France
+     -Autre outillage spécifique : Indiqué dans le mail au niveau de **Besoin de matériel spécifique** mais ne pas mettre le matériel que l’on envoie
+     -Procédure : On choisit **Oui**
+     -Lien de la procédure : On vérifie que la procédure est présente et 1 seule fois. Si plusieurs fois, alors on supprime pour qu’il ne reste qu’1 procédure
+     -Validation de l’intervention : On laisse sur **Client**
+     -Téléphone/Contact pour la validation : On vérifie qu’il y a bien les numéros
